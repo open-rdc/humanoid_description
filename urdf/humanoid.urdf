@@ -1,0 +1,1852 @@
+<robot name="HumanoidRobot">
+
+  <link name="waist_link">
+    <inertial>
+      <origin xyz="0.043887 0 0.072009" rpy="0 0 0"/>
+      <mass value="0.9599298"/>
+      <inertia ixx="0.008772675" iyy="0.006342442" izz="0.011897647" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/waist_model2.stl"/>
+      </geometry>
+      <material name="gray">
+        <color rgba="0.8 0.8 0.8 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/waist_model2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+
+
+
+
+<!-- ここから左足 -->
+
+
+
+
+
+  <link name="left_hip_motor_link">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_hip_motor_joint" type="fixed">
+    <origin xyz="0 0.075 0" rpy="0 0 0"/>
+    <parent link="waist_link"/>
+    <child link="left_hip_motor_link"/>
+  </joint>
+
+
+
+  <link name="left_hip_link">
+    <inertial>
+      <origin xyz="0.040143 -0.012991 -0.002134" rpy="0 0 0"/>
+      <mass value="0.181056"/>
+      <inertia ixx="0.000258413" iyy="0.000443116" izz="0.000240248" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Link-Left2.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Link-Left2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_hip_motor_joint2" type="revolute">
+    <origin xyz="0.0295 0 0" rpy="0 0 0"/>
+    <parent link="left_hip_motor_link"/>
+    <child link="left_hip_link"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="left_hip_motor_link2">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint" type="fixed">
+    <origin xyz="0.061292 -0.02 0.000062" rpy="0 0 1.5708"/>
+    <parent link="left_hip_link"/>
+    <child link="left_hip_motor_link2"/>
+  </joint>
+
+
+
+  <link name="RP_Hip-Base">
+    <inertial>
+      <origin xyz="0 0.008171 -0.009954" rpy="0 0 0"/>
+      <mass value="0.078802"/>
+      <inertia ixx="0.000045723" iyy="0.000102778" izz="0.000064215" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Base.stl"/>
+      </geometry>
+      <material name="sian">
+        <color rgba="0 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Base.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint2" type="revolute">
+    <origin xyz="0.0295 0 -0.000088" rpy="-1.5708 -0.286 -1.5708"/>
+    <parent link="left_hip_motor_link2"/>
+    <child link="RP_Hip-Base"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+  
+  <link name="left_hip_motor_link3">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="mazenta">
+        <color rgba="1 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint3" type="fixed">
+    <origin xyz="0 0.000054 0.018" rpy="0 -1.5708 1.5708"/>
+    <parent link="RP_Hip-Base"/>
+    <child link="left_hip_motor_link3"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-cover">
+    <inertial>
+      <origin xyz="0.013003 -0.066202 0.001500" rpy="0 0 0"/>
+      <mass value="0.149928"/>
+      <inertia ixx="0.000777040" iyy="0.000128184" izz="0.000905000" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint4" type="fixed">
+    <origin xyz="0.027 0 -0.00008" rpy="1.5708 0 -1.5708"/>
+    <parent link="left_hip_motor_link3"/>
+    <child link="RP_Thigh-cover"/>
+  </joint>
+
+
+
+  <link name="Thigh-cover-connect">
+    <inertial>
+      <origin xyz="0.011422 0.015000 -0.036128" rpy="0 0 0"/>
+      <mass value="0.108797"/>
+      <inertia ixx="0.000488809" iyy="0.000639464" izz="0.000166974" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-cover-connect.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-cover-connect.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint5" type="fixed">
+    <origin xyz="0 -0.000089 0" rpy="-1.5708 0 0"/>
+    <parent link="RP_Thigh-cover"/>
+    <child link="Thigh-cover-connect"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-cover2">
+    <inertial>
+      <origin xyz="0.013003 -0.066202 0.001500" rpy="0 0 0"/>
+      <mass value="0.149928"/>
+      <inertia ixx="0.000777040" iyy="0.000128184" izz="0.000905000" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint6" type="fixed">
+    <origin xyz="0 0.033 -0.000009" rpy="1.5708 0 0"/>
+    <parent link="Thigh-cover-connect"/>
+    <child link="RP_Thigh-cover2"/>
+  </joint>
+
+
+
+  <link name="Thigh-Base_Left">
+    <inertial>
+      <origin xyz="-0.000808 0.005654 0.002439" rpy="0 0 0"/>
+      <mass value="0.044987"/>
+      <inertia ixx="0.000009276" iyy="0.000021354" izz="0.000013663" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base_Left.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base_Left.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint7" type="revolute">
+    <origin xyz="0.0295 0 -0.000088" rpy="0 0 -1.5708"/>
+    <parent link="left_hip_motor_link3"/>
+    <child link="Thigh-Base_Left"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="Thigh-Base-Cover">
+    <inertial>
+      <origin xyz="0.008207 0.002438 0.001815" rpy="0 0 0"/>
+      <mass value="0.023695"/>
+      <inertia ixx="0.000005215" iyy="0.000013708" izz="0.000008592" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base-Cover.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base-Cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint8" type="fixed">
+    <origin xyz="0 0.017 -0.00005" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Left"/>
+    <child link="Thigh-Base-Cover"/>
+  </joint>
+
+
+
+  <link name="simring_34mm">
+    <inertial>
+      <origin xyz="0 0.001000 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint9" type="fixed">
+    <origin xyz="0.029292 0.005 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Left"/>
+    <child link="simring_34mm"/>
+  </joint>
+
+
+
+  <link name="simring_34mm2">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint10" type="fixed">
+    <origin xyz="0.029292 0.015 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Left"/>
+    <child link="simring_34mm2"/>
+  </joint>
+
+
+
+  <link name="628ZZ">
+    <inertial>
+      <origin xyz="0 0.00400 0" rpy="0 0 0"/>
+      <mass value="0.002947"/>
+      <inertia ixx="0.000000133" iyy="0.000000238" izz="0.000000133" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint11" type="fixed">
+    <origin xyz="0.029292 0.007 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Left"/>
+    <child link="628ZZ"/>
+  </joint>
+
+
+
+  <link name="CLBKHM8-20-HC">
+    <inertial>
+      <origin xyz="0.000006 0.009165 0.000038" rpy="0 0 0"/>
+      <mass value="0.000953"/>
+      <inertia ixx="0.000000047650" iyy="0.000000011269" izz="0.000000047855" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint12" type="fixed">
+    <origin xyz="0.029292 0.0005 0.006478" rpy="0 -3.14159 0"/>
+    <parent link="Thigh-Base_Left"/>
+    <child link="CLBKHM8-20-HC"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-Link">
+    <inertial>
+      <origin xyz="0 0.004000 -0.080" rpy="0 0 0"/>
+      <mass value="0.077850"/>
+      <inertia ixx="0.000212000" iyy="0.000215739" izz="0.000004569" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-Link.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-Link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint13" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <parent link="628ZZ"/>
+    <child link="RP_Thigh-Link"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="628ZZ2">
+    <inertial>
+      <origin xyz="0 0.00400 0" rpy="0 0 0"/>
+      <mass value="0.002947"/>
+      <inertia ixx="0.000000133" iyy="0.000000238" izz="0.000000133" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint14" type="fixed">
+    <origin xyz="0 0 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link"/>
+    <child link="628ZZ2"/>
+  </joint>
+
+
+
+  <link name="simring_34mm3">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint15" type="fixed">
+    <origin xyz="0 -0.002 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link"/>
+    <child link="simring_34mm3"/>
+  </joint>
+
+
+
+  <link name="simring_34mm4">
+    <inertial>
+      <origin xyz="0 0.001 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint16" type="fixed">
+    <origin xyz="0 0.008 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link"/>
+    <child link="simring_34mm4"/>
+  </joint>
+
+
+
+  <link name="CLBKHM8-20-HC2">
+    <inertial>
+      <origin xyz="0.000006 0.009165 0.000038" rpy="0 0 0"/>
+      <mass value="0.000953"/>
+      <inertia ixx="0.000000047650" iyy="0.000000011269" izz="0.000000047855" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint17" type="fixed">
+    <origin xyz="0 -0.0065 -0.16" rpy="0 1.3265 0"/>
+    <parent link="RP_Thigh-Link"/>
+    <child link="CLBKHM8-20-HC2"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Inside-Left">
+    <inertial>
+      <origin xyz="-0.028252 0.002527 -0.022378" rpy="0 0 0"/>
+      <mass value="0.037880"/>
+      <inertia ixx="0.000027149" iyy="0.000032544" izz="0.000005552" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Inside-Left.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Inside-Left.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint18" type="revolute">
+    <origin xyz="0 -0.007 0" rpy="0 0 0"/>
+    <parent link="628ZZ2"/>
+    <child link="RP_Calf-Link-cover-Inside-Left"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Outside-Left">
+    <inertial>
+      <origin xyz="-0.027920 0.002491 -0.022115" rpy="0 0 0"/>
+      <mass value="0.038332"/>
+      <inertia ixx="0.000027694" iyy="0.000033134" izz="0.000005601" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Outside-Left.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Outside-Left.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint19" type="fixed">
+    <origin xyz="0 0.017 0" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Left"/>
+    <child link="RP_Calf-Link-cover-Outside-Left"/>
+  </joint>
+
+
+
+  <link name="F688ZZ">
+    <inertial>
+      <origin xyz="0 0.002641 0" rpy="0 0 0"/>
+      <mass value="0.002194"/>
+      <inertia ixx="0.000000051282" iyy="0.000000092930" izz="0.000000051282" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint20" type="fixed">
+    <origin xyz="-0.029301 0.0039 -0.006439" rpy="0 0 3.1416"/>
+    <parent link="RP_Calf-Link-cover-Outside-Left"/>
+    <child link="F688ZZ"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Simring5.5">
+    <inertial>
+      <origin xyz="0 0.002750 0" rpy="0 0 0"/>
+      <mass value="0.000447"/>
+      <inertia ixx="0.000000007675" iyy="0.000000013097" izz="0.000000007675" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring5.5.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring5.5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint21" type="fixed">
+    <origin xyz="-0.029301 0.005 -0.006439" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Outside-Left"/>
+    <child link="RP_Calf-Link-cover-Simring5.5"/>
+  </joint>
+
+
+
+  <link name="F688ZZ2">
+    <inertial>
+      <origin xyz="0 0.002641 0" rpy="0 0 0"/>
+      <mass value="0.002194"/>
+      <inertia ixx="0.000000051282" iyy="0.000000092930" izz="0.000000051282" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint22" type="fixed">
+    <origin xyz="-0.029301 0.0011 -0.006439" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Left"/>
+    <child link="F688ZZ2"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Simring2.5">
+    <inertial>
+      <origin xyz="0 0.001250 0" rpy="0 0 0"/>
+      <mass value="0.000203"/>
+      <inertia ixx="0.000000003082" iyy="0.000000005953" izz="0.000000003082" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring2.5.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring2.5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint23" type="fixed">
+    <origin xyz="-0.029301 -0.0025 -0.006439" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Left"/>
+    <child link="RP_Calf-Link-cover-Simring2.5"/>
+  </joint>
+
+
+
+  <link name="PSFGW8">
+    <inertial>
+      <origin xyz="0 0.01800 0" rpy="0 0 0"/>
+      <mass value="0.001530"/>
+      <inertia ixx="0.000000154114" iyy="0.000000013889" izz="0.000000154114" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/PSFGW8.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/PSFGW8.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint24" type="revolute">
+    <origin xyz="0 -0.0066 0" rpy="0 0 0"/>
+    <parent link="F688ZZ2"/>
+    <child link="PSFGW8"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+<!--
+  <joint name="left_leg_joint25" type="fixed">
+    <origin xyz="0 -0.16 0.003" rpy="-1.5708 0 0"/>
+    <parent link="RP_Thigh-cover"/>
+    <child link="PSFGW8"/>
+  </joint>
+-->
+
+
+
+  <link name="RP_Calf-Link">
+    <inertial>
+      <origin xyz="-0.015842 0.011000 -0.049921" rpy="0 0 0"/>
+      <mass value="0.089035"/>
+      <inertia ixx="0.000109988" iyy="0.000117084" izz="0.000013079" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint25" type="fixed">
+    <origin xyz="-0.038072 0 -0.034081" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Left"/>
+    <child link="RP_Calf-Link"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Foot">
+    <inertial>
+      <origin xyz="-0.007450 0.011000 -0.023477" rpy="0 0 0"/>
+      <mass value="0.042411"/>
+      <inertia ixx="0.000011554" iyy="0.000012457" izz="0.000008588" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Foot.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Foot.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="left_leg_joint26" type="fixed">
+    <origin xyz="-0.027827 0 -0.087691" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link"/>
+    <child link="RP_Calf-Foot"/>
+  </joint>
+
+
+
+
+
+<!-- ここから右足 -->
+
+
+
+
+
+  <link name="right_hip_motor_link">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_hip_motor_joint" type="fixed">
+    <origin xyz="0 -0.075 0" rpy="0 0 0"/>
+    <parent link="waist_link"/>
+    <child link="right_hip_motor_link"/>
+  </joint>
+
+
+
+  <link name="right_hip_link">
+    <inertial>
+      <origin xyz="-0.040143 0.002134 -0.012991" rpy="0 0 0"/>
+      <mass value="0.181056"/>
+      <inertia ixx="0.000258413" iyy="0.000240248" izz="0.000443116" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Link-Right2.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Link-Right2.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_hip_motor_joint2" type="revolute">
+    <origin xyz="0.0295 0 0" rpy="1.5708 3.1416 0"/>
+    <parent link="right_hip_motor_link"/>
+    <child link="right_hip_link"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="right_hip_motor_link2">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint" type="fixed">
+    <origin xyz="-0.061292 0.000062 -0.02" rpy="0 -1.5708 1.5708"/>
+    <parent link="right_hip_link"/>
+    <child link="right_hip_motor_link2"/>
+  </joint>
+
+
+
+  <link name="RP_Hip-Base2">
+    <inertial>
+      <origin xyz="0.000000 0.008171 -0.009954" rpy="0 0 0"/>
+      <mass value="0.078802"/>
+      <inertia ixx="0.000045723" iyy="0.000102778" izz="0.000064215" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Base.stl"/>
+      </geometry>
+      <material name="sian">
+        <color rgba="0 1 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Hip-Base.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint2" type="revolute">
+    <origin xyz="0.0295 0 -0.000088" rpy="-1.5708 0.286 -1.5708"/>
+    <parent link="right_hip_motor_link2"/>
+    <child link="RP_Hip-Base2"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="right_hip_motor_link3">
+    <inertial>
+      <origin xyz="0.015516 -0.000001 -0.000344" rpy="0 0 0"/>
+      <mass value="0.396000"/>
+      <inertia ixx="0.000396389" iyy="0.000220137" izz="0.000213407" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+      <material name="mazenta">
+        <color rgba="1 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/motor.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint3" type="fixed">
+    <origin xyz="0 0.000054 0.018" rpy="0 -1.5708 1.5708"/>
+    <parent link="RP_Hip-Base2"/>
+    <child link="right_hip_motor_link3"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-cover3">
+    <inertial>
+      <origin xyz="0.013003 -0.066202 0.001500" rpy="0 0 0"/>
+      <mass value="0.149928"/>
+      <inertia ixx="0.000777040" iyy="0.000128184" izz="0.000905000" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint4" type="fixed">
+    <origin xyz="0.024 0 -0.00008" rpy="1.5708 0 1.5708"/>
+    <parent link="right_hip_motor_link3"/>
+    <child link="RP_Thigh-cover3"/>
+  </joint>
+
+
+
+  <link name="Thigh-cover-connect2">
+    <inertial>
+      <origin xyz="0.011422 0.015000 -0.036128" rpy="0 0 0"/>
+      <mass value="0.108797"/>
+      <inertia ixx="0.000488809" iyy="0.000639464" izz="0.000166974" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-cover-connect.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-cover-connect.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint5" type="fixed">
+    <origin xyz="0 -0.000089 0.033" rpy="-1.5708 0 0"/>
+    <parent link="RP_Thigh-cover3"/>
+    <child link="Thigh-cover-connect2"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-cover4">
+    <inertial>
+      <origin xyz="0.013003 -0.066202 0.001500" rpy="0 0 0"/>
+      <mass value="0.149928"/>
+      <inertia ixx="0.000777040" iyy="0.000128184" izz="0.000905000" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint6" type="fixed">
+    <origin xyz="0 0 -0.000009" rpy="1.5708 0 0"/>
+    <parent link="Thigh-cover-connect2"/>
+    <child link="RP_Thigh-cover4"/>
+  </joint>
+
+
+
+  <link name="Thigh-Base_Right">
+    <inertial>
+      <origin xyz="0.075964 0.040659 0.017655" rpy="0 0 0"/>
+      <mass value="0.044987"/>
+      <inertia ixx="0.000009276" iyy="0.000021354" izz="0.000013663" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base_Right.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base_Right.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint7" type="revolute">
+    <origin xyz="0.0295 0 -0.000088" rpy="0 0 1.5708"/>
+    <parent link="right_hip_motor_link3"/>
+    <child link="Thigh-Base_Right"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="Thigh-Base-Cover2">
+    <inertial>
+      <origin xyz="0.008207 0.002438 0.001815" rpy="0 0 0"/>
+      <mass value="0.023695"/>
+      <inertia ixx="0.000005215" iyy="0.000013708" izz="0.000008592" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base-Cover.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/Thigh-Base-Cover.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint8" type="fixed">
+    <origin xyz="0 -0.022 -0.00005" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Right"/>
+    <child link="Thigh-Base-Cover2"/>
+  </joint>
+
+
+
+  <link name="simring_34mm5">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint9" type="fixed">
+    <origin xyz="0.029292 -0.007 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Right"/>
+    <child link="simring_34mm5"/>
+  </joint>
+
+
+
+  <link name="simring_34mm6">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="rigt_leg_joint10" type="fixed">
+    <origin xyz="0.029292 -0.017 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Right"/>
+    <child link="simring_34mm6"/>
+  </joint>
+
+
+
+  <link name="628ZZ3">
+    <inertial>
+      <origin xyz="0 0.0040 0" rpy="0 0 0"/>
+      <mass value="0.002947"/>
+      <inertia ixx="0.000000133" iyy="0.000000238" izz="0.000000133" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint11" type="fixed">
+    <origin xyz="0.029292 -0.015 0.006478" rpy="0 0 0"/>
+    <parent link="Thigh-Base_Right"/>
+    <child link="628ZZ3"/>
+  </joint>
+
+
+
+  <link name="CLBKHM8-20-HC3">
+    <inertial>
+      <origin xyz="0.000006 0.009165 0.000038" rpy="0 0 0"/>
+      <mass value="0.000953"/>
+      <inertia ixx="0.000000047650" iyy="0.000000011269" izz="0.000000047855" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint12" type="fixed">
+    <origin xyz="0.029292 -0.0005 0.006478" rpy="0 -1.5708 3.1416"/>
+    <parent link="Thigh-Base_Right"/>
+    <child link="CLBKHM8-20-HC3"/>
+  </joint>
+
+
+
+  <link name="RP_Thigh-Link2">
+    <inertial>
+      <origin xyz="0.000000 0.004000 -0.080000" rpy="0 0 0"/>
+      <mass value="0.077850"/>
+      <inertia ixx="0.000212000" iyy="0.000215739" izz="0.000004569" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-Link.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Thigh-Link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint13" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <parent link="628ZZ3"/>
+    <child link="RP_Thigh-Link2"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="628ZZ4">
+    <inertial>
+      <origin xyz="0 0.0040 0" rpy="0 0 0"/>
+      <mass value="0.002947"/>
+      <inertia ixx="0.000000133" iyy="0.000000238" izz="0.000000133" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/628ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint14" type="fixed">
+    <origin xyz="0 0 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link2"/>
+    <child link="628ZZ4"/>
+  </joint>
+
+
+
+  <link name="simring_34mm7">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint15" type="fixed">
+    <origin xyz="0 -0.002 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link2"/>
+    <child link="simring_34mm7"/>
+  </joint>
+
+
+
+  <link name="simring_34mm8">
+    <inertial>
+      <origin xyz="0 0.0010 0" rpy="0 0 0"/>
+      <mass value="0.001713"/>
+      <inertia ixx="0.000000131" iyy="0.000000262" izz="0.000000131" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/simring_34mm.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint16" type="fixed">
+    <origin xyz="0 0.008 -0.16" rpy="0 0 0"/>
+    <parent link="RP_Thigh-Link2"/>
+    <child link="simring_34mm8"/>
+  </joint>
+
+
+
+  <link name="CLBKHM8-20-HC4">
+    <inertial>
+      <origin xyz="0.000006 0.009165 0.000038" rpy="0 0 0"/>
+      <mass value="0.000953"/>
+      <inertia ixx="0.000000047650" iyy="0.000000011269" izz="0.000000047855" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/CLBKHM8-20-HC.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint17" type="fixed">
+    <origin xyz="0 0.0145 -0.16" rpy="3.1416 1.3265 0"/>
+    <parent link="RP_Thigh-Link2"/>
+    <child link="CLBKHM8-20-HC4"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Inside-Right">
+    <inertial>
+      <origin xyz="-0.028253 -0.002527 -0.022378" rpy="0 0 0"/>
+      <mass value="0.037880"/>
+      <inertia ixx="0.000027149" iyy="0.000032544" izz="0.000005552" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Inside-Right.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Inside-Right.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint18" type="revolute">
+    <origin xyz="0 0.015 0" rpy="0 0 0"/>
+    <parent link="628ZZ4"/>
+    <child link="RP_Calf-Link-cover-Inside-Right"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Outside-Right">
+    <inertial>
+      <origin xyz="-0.027920 0.002509 -0.022115" rpy="0 0 0"/>
+      <mass value="0.038332"/>
+      <inertia ixx="0.000027694" iyy="0.000033134" izz="0.000005601" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Outside-Right.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Outside-Right.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint19" type="fixed">
+    <origin xyz="0 -0.022 0" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Right"/>
+    <child link="RP_Calf-Link-cover-Outside-Right"/>
+  </joint>
+
+
+
+  <link name="F688ZZ3">
+    <inertial>
+      <origin xyz="0 0.002641 0" rpy="0 0 0"/>
+      <mass value="0.002194"/>
+      <inertia ixx="0.000000051282" iyy="0.000000092930" izz="0.000000051282" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint20" type="fixed">
+    <origin xyz="-0.029301 0.0011 -0.006439" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Outside-Right"/>
+    <child link="F688ZZ3"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Simring5.52">
+    <inertial>
+      <origin xyz="0 0.002750 0" rpy="0 0 0"/>
+      <mass value="0.000447"/>
+      <inertia ixx="0.000000007675" iyy="0.000000013097" izz="0.000000007675" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring5.5.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring5.5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint21" type="fixed">
+    <origin xyz="-0.029301 -0.0055 -0.006439" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Outside-Right"/>
+    <child link="RP_Calf-Link-cover-Simring5.52"/>
+  </joint>
+
+
+
+  <link name="F688ZZ4">
+    <inertial>
+      <origin xyz="0 0.002641 0" rpy="0 0 0"/>
+      <mass value="0.002194"/>
+      <inertia ixx="0.000000051282" iyy="0.000000092930" izz="0.000000051282" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/F688ZZ.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint22" type="fixed">
+    <origin xyz="-0.029301 -0.0011 -0.006439" rpy="0 0 3.1416"/>
+    <parent link="RP_Calf-Link-cover-Inside-Right"/>
+    <child link="F688ZZ4"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Link-cover-Simring2.52">
+    <inertial>
+      <origin xyz="0 0.001250 0" rpy="0 0 0"/>
+      <mass value="0.000203"/>
+      <inertia ixx="0.000000003082" iyy="0.000000005953" izz="0.000000003082" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring2.5.stl"/>
+      </geometry>
+      <material name="red">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link-cover-Simring2.5.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint23" type="fixed">
+    <origin xyz="-0.029301 0.0025 -0.006439" rpy="0 0 3.1416"/>
+    <parent link="RP_Calf-Link-cover-Inside-Right"/>
+    <child link="RP_Calf-Link-cover-Simring2.52"/>
+  </joint>
+
+
+
+  <link name="PSFGW82">
+    <inertial>
+      <origin xyz="0 0.01800 0" rpy="0 0 0"/>
+      <mass value="0.001530"/>
+      <inertia ixx="0.000000154114" iyy="0.000000013889" izz="0.000000154114" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/PSFGW8.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/PSFGW8.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint24" type="revolute">
+    <origin xyz="0 -0.0066 0" rpy="0 0 0"/>
+    <parent link="F688ZZ4"/>
+    <child link="PSFGW82"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.0" upper="1.0" effort="100" velocity="1.0"/>
+  </joint>
+
+<!--
+  <joint name="right_leg_joint25" type="fixed">
+    <origin xyz="0 -0.16 0" rpy="1.5708 0 0"/>
+    <parent link="RP_Thigh-cover3"/>
+    <child link="PSFGW82"/>
+  </joint>
+-->
+
+
+
+  <link name="RP_Calf-Link2">
+    <inertial>
+      <origin xyz="-0.015842 0.011000 -0.049921" rpy="0 0 0"/>
+      <mass value="0.089035"/>
+      <inertia ixx="0.000109988" iyy="0.000117084" izz="0.000013079" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link.stl"/>
+      </geometry>
+      <material name="yellow">
+        <color rgba="1 1 0 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Link.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint25" type="fixed">
+    <origin xyz="-0.038072 -0.022 -0.034081" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link-cover-Inside-Right"/>
+    <child link="RP_Calf-Link2"/>
+  </joint>
+
+
+
+  <link name="RP_Calf-Foot2">
+    <inertial>
+      <origin xyz="-0.007450 0.011000 -0.023477" rpy="0 0 0"/>
+      <mass value="0.042411"/>
+      <inertia ixx="0.000011554" iyy="0.000012457" izz="0.000008588" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Foot.stl"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/RP_Calf-Foot.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="right_leg_joint26" type="fixed">
+    <origin xyz="-0.027827 0 -0.087691" rpy="0 0 0"/>
+    <parent link="RP_Calf-Link2"/>
+    <child link="RP_Calf-Foot2"/>
+  </joint>
+
+
+
+<!-- ここから胴体 -->
+
+
+
+  <link name="body_link">
+    <inertial>
+      <origin xyz="-0.114121 0.071929 -0.392637" rpy="0 0 0"/>
+      <mass value="2.818441"/>
+      <inertia ixx="0.031774351" iyy="0.035448902" izz="0.046598521" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/body.stl"/>
+      </geometry>
+      <material name="body_black">
+        <color rgba="0.2 0.2 0.2 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://humanoid_description/meshes/body.stl"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <joint name="body_joint" type="fixed">  
+    <origin xyz="0 0 0.113" rpy="0 0 0"/>
+    <parent link="waist_link"/>
+    <child link="body_link"/>
+  </joint>
+</robot>
