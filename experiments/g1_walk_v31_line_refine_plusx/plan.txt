@@ -1,0 +1,6 @@
+v31: v30 model_1499.pt actor initialization; fresh critic and optimizer.
+1500 PPO updates, 64 environments, GPU1; 500 updates each at 30/60/120s.
+Only incremental line costs: offset x1.25, lateral velocity x1.10, heading x1.10.
+Target speed0.12m/s, contact events, posture, slip, mechanics and reset distribution retained.
+Compare using same16 prescribed120s cases; retain failure cases. No generic success probability claim.
+Baseline: records/v30_walking_evidence_20261202/summary.json

@@ -1,0 +1,12 @@
+{
+  "description": "Original zero-angle initial posture, restored at user request.",
+  "joint_positions": {
+    "left_hip_motor_joint2": 0.0,
+    "right_hip_motor_joint2": 0.0,
+    "left_leg_joint2": 0.0,
+    "right_leg_joint2": 0.0,
+    "left_leg_joint18": 0.0,
+    "right_leg_joint18": 0.0
+  },
+  "notes": "All six initial joint angles and zero-action PD references are zero radians. Ground height is recomputed from the feet. No forward lean by default. Calibrated-posture validation results do not apply."
+}

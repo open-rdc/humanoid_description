@@ -1,0 +1,33 @@
+{
+  "description": "Provisional standing-task nominal pose; derived from the corrected body COM, not a validated hardware pose.",
+  "joint_positions": {
+    "left_hip_motor_joint2": 1.4737366679742532e-05,
+    "right_hip_motor_joint2": -2.1189219857525045e-05,
+    "left_leg_joint2": 0.4668090341141585,
+    "right_leg_joint2": -0.4334760152099321,
+    "left_leg_joint18": -0.4880923010475467,
+    "right_leg_joint18": -0.45475499163096567
+  },
+  "model": "humanoid_6dof_stand.usda",
+  "waist_mass_kg": 2.0,
+  "assumption": "body_link uniform-surface-density approximation; needs actual CAD/assembly validation",
+  "nominal_waist_height_m": 0.3413745454404226,
+  "com_relative_to_waist": [
+    0.06859929629355542,
+    0.00022364864770471233,
+    0.0736465395624527
+  ],
+  "contact_relative_to_waist": [
+    [
+      0.06599288001596876,
+      0.14300469231801377,
+      -0.3400478490516952
+    ],
+    [
+      0.07120586196689362,
+      -0.14299550002282294,
+      -0.34004793587828824
+    ]
+  ],
+  "optimization_residual": 0.002802358047574869
+}

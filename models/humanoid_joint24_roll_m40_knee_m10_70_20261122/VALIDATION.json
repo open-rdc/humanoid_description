@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "usd_changed_attributes": [
+    "/World/HumanoidRobot/joints/left_leg_joint18.physics:lowerLimit",
+    "/World/HumanoidRobot/joints/right_leg_joint18.physics:lowerLimit"
+  ],
+  "knee_limits_deg": [
+    -10,
+    70
+  ],
+  "zero_axes_geometry_mass_inertia_and_other_attributes": "identical to previous snapshot"
+}

@@ -1,0 +1,201 @@
+{
+  "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_1250.pt",
+  "checkpoint_sha256": "da2024ebc58b48e9cb2bb3195b4b5e29c6c497a02fc301b892e56cdf831536cc",
+  "metadata_file": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/task_config.json",
+  "landing_states_file": "/workspace/isaaclab/data_storage/humanoid_description/logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/landing_states.json",
+  "model_usd": "/workspace/isaaclab/data_storage/humanoid_description/models/humanoid_joint24_roll_m40_knee_m10_70_20261122/usd/humanoid_joint24_original_preview.usda",
+  "scope": "New evaluation cases fixed before running. Poses held out from prior model-selection evaluation, but all come from the training bank. One deterministic rollout per case; not independent randomized replicates or general success probability. Previously used16 cases reported separately as selection set.",
+  "seed": 42,
+  "num_cases": 24,
+  "horizon_s": 120,
+  "target_speed_m_s": 0.12,
+  "control_hz": 60,
+  "physics_hz": 480,
+  "external_support": false,
+  "terrain": "flat",
+  "primary_velocity": "whole-body COM projected onto initial forward direction",
+  "primary_velocity_window": "2 seconds through termination; all-sample metrics also reported",
+  "instantaneous_tracking_band_m_s": [
+    0.108,
+    0.132
+  ],
+  "goal_per_case": {
+    "complete_120s": true,
+    "mean_forward_displacement_speed_m_s": [
+      0.108,
+      0.132
+    ],
+    "max_abs_lateral_m": 0.2
+  },
+  "model_selection_after_test": false,
+  "cases": [
+    {
+      "case_id": 0,
+      "state_index": 1,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 1,
+      "state_index": 2,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 2,
+      "state_index": 4,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 3,
+      "state_index": 6,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 4,
+      "state_index": 9,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 5,
+      "state_index": 12,
+      "condition": "nominal",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 6,
+      "state_index": 1,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 7,
+      "state_index": 2,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 8,
+      "state_index": 4,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 9,
+      "state_index": 6,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 10,
+      "state_index": 9,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 11,
+      "state_index": 12,
+      "condition": "yaw_half_degree",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 1.0
+    },
+    {
+      "case_id": 12,
+      "state_index": 1,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 13,
+      "state_index": 2,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 0.95
+    },
+    {
+      "case_id": 14,
+      "state_index": 4,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 15,
+      "state_index": 6,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 0.95
+    },
+    {
+      "case_id": 16,
+      "state_index": 9,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 17,
+      "state_index": 12,
+      "condition": "robot_friction_5pct",
+      "yaw_delta_deg": 0.0,
+      "robot_friction_factor": 0.95
+    },
+    {
+      "case_id": 18,
+      "state_index": 1,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 19,
+      "state_index": 2,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 0.95
+    },
+    {
+      "case_id": 20,
+      "state_index": 4,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 21,
+      "state_index": 6,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 0.95
+    },
+    {
+      "case_id": 22,
+      "state_index": 9,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": 0.5,
+      "robot_friction_factor": 1.05
+    },
+    {
+      "case_id": 23,
+      "state_index": 12,
+      "condition": "yaw_and_friction",
+      "yaw_delta_deg": -0.5,
+      "robot_friction_factor": 0.95
+    }
+  ]
+}

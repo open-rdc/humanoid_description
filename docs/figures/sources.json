@@ -1,0 +1,38 @@
+{
+  "model_oblique.png": {
+    "source": "records/thesis_model_images_20261224/isaaclab_model_oblique.png",
+    "sha256": "ff05fc08e77ca2ce8ddb6b5c7f6cff2b155c3cd32a78f226bd4471dfb7f7ed9a"
+  },
+  "model_front.png": {
+    "source": "records/thesis_model_images_20261224/isaaclab_model_front.png",
+    "sha256": "c0f744beee11f196d8cd642ea33379cf4a397196ed7447435d34c3d56d00c7d2"
+  },
+  "knee_one_cover.png": {
+    "source": "records/thesis_knee_one_cover_20261224/isaaclab_left_knee_one_cover_oblique.png",
+    "sha256": "335f4fbcbc917260550b281c84f9aa56b309371870f69ac63380c1ca32201457"
+  },
+  "knee_30deg.png": {
+    "source": "records/thesis_knee_bent_20261224/isaaclab_left_knee_30deg_oblique.png",
+    "sha256": "b6fa16d39c81d96335a02802fca4d64d2072cea7102bff4d94c7dcd1df2e447c"
+  },
+  "knee_60deg.png": {
+    "source": "records/thesis_knee_bent_20261224/isaaclab_left_knee_60deg_oblique.png",
+    "sha256": "85afac7945f6f477ee1e60d69afe8089f780274d41493ba1513a2c247c4d3cd9"
+  },
+  "parallel_64_grid.png": {
+    "source": "records/thesis_parallel_environment_20261224/parallel_64_overview_grid.png",
+    "sha256": "4a681840b320466c143c927d8fb4b0c1db35d6001982d27c23e1e85f689c7a3a"
+  },
+  "parallel_64_plain.png": {
+    "source": "records/thesis_parallel_environment_20261224/parallel_64_overview_plain.png",
+    "sha256": "51b8e4c8ef98f2fee32a09702fd08769b76767ee45c254e4ec32cc9ce01a77c7"
+  },
+  "parallel_close.png": {
+    "source": "records/thesis_parallel_environment_20261224/parallel_environments_close_grid.png",
+    "sha256": "286614a3837f019d4012332825619e598b5ad802a90f19d51ff96c6cebc8c9e6"
+  },
+  "joint_structure.png": {
+    "source": "text/image(1).png",
+    "sha256": "86a8f855be2da91d8354e9ca60deb0b7b8b66971f84d7b92f0c6a4f9efe4df59"
+  }
+}

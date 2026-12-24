@@ -1,0 +1,740 @@
+[
+  {
+    "model": "model_1250",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_1250.pt",
+    "completed": 16,
+    "all_criteria": 16,
+    "completed_speed_median": 0.12262882068929183,
+    "completed_max_lateral_median": 0.162228025496006,
+    "completed_end_lateral_median": 0.11711545288562775,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": true,
+        "mean_speed_m_s": 0.12302626800431131,
+        "max_abs_lateral_m": 0.1673615276813507,
+        "all_criteria": true
+      },
+      {
+        "case_id": 1,
+        "completed": true,
+        "mean_speed_m_s": 0.12241887589232228,
+        "max_abs_lateral_m": 0.18062128126621246,
+        "all_criteria": true
+      },
+      {
+        "case_id": 2,
+        "completed": true,
+        "mean_speed_m_s": 0.12174536907303612,
+        "max_abs_lateral_m": 0.16952134668827057,
+        "all_criteria": true
+      },
+      {
+        "case_id": 3,
+        "completed": true,
+        "mean_speed_m_s": 0.12397487654687961,
+        "max_abs_lateral_m": 0.17766205966472626,
+        "all_criteria": true
+      },
+      {
+        "case_id": 4,
+        "completed": true,
+        "mean_speed_m_s": 0.12296024072930323,
+        "max_abs_lateral_m": 0.1413647085428238,
+        "all_criteria": true
+      },
+      {
+        "case_id": 5,
+        "completed": true,
+        "mean_speed_m_s": 0.12179926710503683,
+        "max_abs_lateral_m": 0.18053697049617767,
+        "all_criteria": true
+      },
+      {
+        "case_id": 6,
+        "completed": true,
+        "mean_speed_m_s": 0.12268488465754385,
+        "max_abs_lateral_m": 0.14712651073932648,
+        "all_criteria": true
+      },
+      {
+        "case_id": 7,
+        "completed": true,
+        "mean_speed_m_s": 0.12276324783369706,
+        "max_abs_lateral_m": 0.15170252323150635,
+        "all_criteria": true
+      },
+      {
+        "case_id": 8,
+        "completed": true,
+        "mean_speed_m_s": 0.12257275672103982,
+        "max_abs_lateral_m": 0.1352316290140152,
+        "all_criteria": true
+      },
+      {
+        "case_id": 9,
+        "completed": true,
+        "mean_speed_m_s": 0.12233632391468487,
+        "max_abs_lateral_m": 0.14939528703689575,
+        "all_criteria": true
+      },
+      {
+        "case_id": 10,
+        "completed": true,
+        "mean_speed_m_s": 0.12213394995910755,
+        "max_abs_lateral_m": 0.16277630627155304,
+        "all_criteria": true
+      },
+      {
+        "case_id": 11,
+        "completed": true,
+        "mean_speed_m_s": 0.12348426217949379,
+        "max_abs_lateral_m": 0.16167974472045898,
+        "all_criteria": true
+      },
+      {
+        "case_id": 12,
+        "completed": true,
+        "mean_speed_m_s": 0.12288279956637993,
+        "max_abs_lateral_m": 0.14865124225616455,
+        "all_criteria": true
+      },
+      {
+        "case_id": 13,
+        "completed": true,
+        "mean_speed_m_s": 0.1224341209041756,
+        "max_abs_lateral_m": 0.17766273021697998,
+        "all_criteria": true
+      },
+      {
+        "case_id": 14,
+        "completed": true,
+        "mean_speed_m_s": 0.121803734100168,
+        "max_abs_lateral_m": 0.14961746335029602,
+        "all_criteria": true
+      },
+      {
+        "case_id": 15,
+        "completed": true,
+        "mean_speed_m_s": 0.12345778609269327,
+        "max_abs_lateral_m": 0.16754254698753357,
+        "all_criteria": true
+      }
+    ]
+  },
+  {
+    "model": "model_1499",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_1499.pt",
+    "completed": 13,
+    "all_criteria": 0,
+    "completed_speed_median": 0.09695597035402323,
+    "completed_max_lateral_median": 0.38051533699035645,
+    "completed_end_lateral_median": 0.34324684739112854,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": true,
+        "mean_speed_m_s": 0.09626722647127368,
+        "max_abs_lateral_m": 0.3675592243671417,
+        "all_criteria": false
+      },
+      {
+        "case_id": 1,
+        "completed": true,
+        "mean_speed_m_s": 0.09862527530679174,
+        "max_abs_lateral_m": 0.38051533699035645,
+        "all_criteria": false
+      },
+      {
+        "case_id": 2,
+        "completed": true,
+        "mean_speed_m_s": 0.09772694827881367,
+        "max_abs_lateral_m": 0.3573108911514282,
+        "all_criteria": false
+      },
+      {
+        "case_id": 3,
+        "completed": true,
+        "mean_speed_m_s": 0.09674858891280066,
+        "max_abs_lateral_m": 0.38560980558395386,
+        "all_criteria": false
+      },
+      {
+        "case_id": 4,
+        "completed": false,
+        "mean_speed_m_s": 0.09962923386517693,
+        "max_abs_lateral_m": 0.43891072273254395,
+        "all_criteria": false
+      },
+      {
+        "case_id": 5,
+        "completed": true,
+        "mean_speed_m_s": 0.09773644660475983,
+        "max_abs_lateral_m": 0.37974268198013306,
+        "all_criteria": false
+      },
+      {
+        "case_id": 6,
+        "completed": true,
+        "mean_speed_m_s": 0.09539493836865091,
+        "max_abs_lateral_m": 0.36991289258003235,
+        "all_criteria": false
+      },
+      {
+        "case_id": 7,
+        "completed": true,
+        "mean_speed_m_s": 0.09765061989047823,
+        "max_abs_lateral_m": 0.38761284947395325,
+        "all_criteria": false
+      },
+      {
+        "case_id": 8,
+        "completed": true,
+        "mean_speed_m_s": 0.09695597035402323,
+        "max_abs_lateral_m": 0.36532628536224365,
+        "all_criteria": false
+      },
+      {
+        "case_id": 9,
+        "completed": true,
+        "mean_speed_m_s": 0.0965180935537108,
+        "max_abs_lateral_m": 0.3807744085788727,
+        "all_criteria": false
+      },
+      {
+        "case_id": 10,
+        "completed": false,
+        "mean_speed_m_s": 0.0943992421210051,
+        "max_abs_lateral_m": 0.3797500431537628,
+        "all_criteria": false
+      },
+      {
+        "case_id": 11,
+        "completed": true,
+        "mean_speed_m_s": 0.09878276470452982,
+        "max_abs_lateral_m": 0.39101457595825195,
+        "all_criteria": false
+      },
+      {
+        "case_id": 12,
+        "completed": true,
+        "mean_speed_m_s": 0.09526196975379474,
+        "max_abs_lateral_m": 0.3840889632701874,
+        "all_criteria": false
+      },
+      {
+        "case_id": 13,
+        "completed": true,
+        "mean_speed_m_s": 0.09667330971193373,
+        "max_abs_lateral_m": 0.38048386573791504,
+        "all_criteria": false
+      },
+      {
+        "case_id": 14,
+        "completed": false,
+        "mean_speed_m_s": 0.10804390731007688,
+        "max_abs_lateral_m": 0.36776497960090637,
+        "all_criteria": false
+      },
+      {
+        "case_id": 15,
+        "completed": true,
+        "mean_speed_m_s": 0.09705182793637517,
+        "max_abs_lateral_m": 0.3944743871688843,
+        "all_criteria": false
+      }
+    ]
+  },
+  {
+    "model": "model_250",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_250.pt",
+    "completed": 13,
+    "all_criteria": 0,
+    "completed_speed_median": 0.0881894844607324,
+    "completed_max_lateral_median": 0.07215160131454468,
+    "completed_end_lateral_median": 0.019411781802773476,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": true,
+        "mean_speed_m_s": 0.0881519203700031,
+        "max_abs_lateral_m": 0.04778693988919258,
+        "all_criteria": false
+      },
+      {
+        "case_id": 1,
+        "completed": true,
+        "mean_speed_m_s": 0.0881894844607324,
+        "max_abs_lateral_m": 0.05554645508527756,
+        "all_criteria": false
+      },
+      {
+        "case_id": 2,
+        "completed": false,
+        "mean_speed_m_s": 0.09295064278078924,
+        "max_abs_lateral_m": 0.10056176781654358,
+        "all_criteria": false
+      },
+      {
+        "case_id": 3,
+        "completed": false,
+        "mean_speed_m_s": 0.08851673647109964,
+        "max_abs_lateral_m": 0.0796189233660698,
+        "all_criteria": false
+      },
+      {
+        "case_id": 4,
+        "completed": true,
+        "mean_speed_m_s": 0.089623175291307,
+        "max_abs_lateral_m": 0.05095500871539116,
+        "all_criteria": false
+      },
+      {
+        "case_id": 5,
+        "completed": true,
+        "mean_speed_m_s": 0.08623010301808547,
+        "max_abs_lateral_m": 0.09379557520151138,
+        "all_criteria": false
+      },
+      {
+        "case_id": 6,
+        "completed": false,
+        "mean_speed_m_s": 0.08772955917730564,
+        "max_abs_lateral_m": 0.11062160134315491,
+        "all_criteria": false
+      },
+      {
+        "case_id": 7,
+        "completed": true,
+        "mean_speed_m_s": 0.08751236112403578,
+        "max_abs_lateral_m": 0.09700937569141388,
+        "all_criteria": false
+      },
+      {
+        "case_id": 8,
+        "completed": true,
+        "mean_speed_m_s": 0.08811584262818756,
+        "max_abs_lateral_m": 0.054990436881780624,
+        "all_criteria": false
+      },
+      {
+        "case_id": 9,
+        "completed": true,
+        "mean_speed_m_s": 0.08808180762257968,
+        "max_abs_lateral_m": 0.07703643292188644,
+        "all_criteria": false
+      },
+      {
+        "case_id": 10,
+        "completed": true,
+        "mean_speed_m_s": 0.0898269243183393,
+        "max_abs_lateral_m": 0.05697290226817131,
+        "all_criteria": false
+      },
+      {
+        "case_id": 11,
+        "completed": true,
+        "mean_speed_m_s": 0.08912717986395001,
+        "max_abs_lateral_m": 0.07215160131454468,
+        "all_criteria": false
+      },
+      {
+        "case_id": 12,
+        "completed": true,
+        "mean_speed_m_s": 0.0887582076557942,
+        "max_abs_lateral_m": 0.04280807450413704,
+        "all_criteria": false
+      },
+      {
+        "case_id": 13,
+        "completed": true,
+        "mean_speed_m_s": 0.08817037653138131,
+        "max_abs_lateral_m": 0.07752102613449097,
+        "all_criteria": false
+      },
+      {
+        "case_id": 14,
+        "completed": true,
+        "mean_speed_m_s": 0.09000747199521526,
+        "max_abs_lateral_m": 0.08063721656799316,
+        "all_criteria": false
+      },
+      {
+        "case_id": 15,
+        "completed": true,
+        "mean_speed_m_s": 0.08901104593892978,
+        "max_abs_lateral_m": 0.09056311100721359,
+        "all_criteria": false
+      }
+    ]
+  },
+  {
+    "model": "model_499",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_499.pt",
+    "completed": 0,
+    "all_criteria": 0,
+    "completed_speed_median": null,
+    "completed_max_lateral_median": null,
+    "completed_end_lateral_median": null,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": false,
+        "mean_speed_m_s": 0.11263640633298067,
+        "max_abs_lateral_m": 0.1425907164812088,
+        "all_criteria": false
+      },
+      {
+        "case_id": 1,
+        "completed": false,
+        "mean_speed_m_s": 0.11043990867725317,
+        "max_abs_lateral_m": 0.13640449941158295,
+        "all_criteria": false
+      },
+      {
+        "case_id": 2,
+        "completed": false,
+        "mean_speed_m_s": 0.057741631753742695,
+        "max_abs_lateral_m": 0.16111072897911072,
+        "all_criteria": false
+      },
+      {
+        "case_id": 3,
+        "completed": false,
+        "mean_speed_m_s": 0.1132753963488995,
+        "max_abs_lateral_m": 0.20922742784023285,
+        "all_criteria": false
+      },
+      {
+        "case_id": 4,
+        "completed": false,
+        "mean_speed_m_s": 0.16483006216967067,
+        "max_abs_lateral_m": 0.15608468651771545,
+        "all_criteria": false
+      },
+      {
+        "case_id": 5,
+        "completed": false,
+        "mean_speed_m_s": 0.11043775406329084,
+        "max_abs_lateral_m": 0.1819169819355011,
+        "all_criteria": false
+      },
+      {
+        "case_id": 6,
+        "completed": false,
+        "mean_speed_m_s": 0.10743494128532828,
+        "max_abs_lateral_m": 0.18621307611465454,
+        "all_criteria": false
+      },
+      {
+        "case_id": 7,
+        "completed": false,
+        "mean_speed_m_s": 0.11140622825266046,
+        "max_abs_lateral_m": 0.13788682222366333,
+        "all_criteria": false
+      },
+      {
+        "case_id": 8,
+        "completed": false,
+        "mean_speed_m_s": 0.11246920903723255,
+        "max_abs_lateral_m": 0.24715521931648254,
+        "all_criteria": false
+      },
+      {
+        "case_id": 9,
+        "completed": false,
+        "mean_speed_m_s": 0.10903895766039423,
+        "max_abs_lateral_m": 0.18824350833892822,
+        "all_criteria": false
+      },
+      {
+        "case_id": 10,
+        "completed": false,
+        "mean_speed_m_s": 0.10838201358391872,
+        "max_abs_lateral_m": 0.17555446922779083,
+        "all_criteria": false
+      },
+      {
+        "case_id": 11,
+        "completed": false,
+        "mean_speed_m_s": 0.10789872845475672,
+        "max_abs_lateral_m": 0.2134048193693161,
+        "all_criteria": false
+      },
+      {
+        "case_id": 12,
+        "completed": false,
+        "mean_speed_m_s": 0.10624911028129055,
+        "max_abs_lateral_m": 0.1719333827495575,
+        "all_criteria": false
+      },
+      {
+        "case_id": 13,
+        "completed": false,
+        "mean_speed_m_s": 0.11266253759320798,
+        "max_abs_lateral_m": 0.19868364930152893,
+        "all_criteria": false
+      },
+      {
+        "case_id": 14,
+        "completed": false,
+        "mean_speed_m_s": 0.11476034228212753,
+        "max_abs_lateral_m": 0.21490851044654846,
+        "all_criteria": false
+      },
+      {
+        "case_id": 15,
+        "completed": false,
+        "mean_speed_m_s": 0.11270163771145808,
+        "max_abs_lateral_m": 0.18747858703136444,
+        "all_criteria": false
+      }
+    ]
+  },
+  {
+    "model": "model_750",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_750.pt",
+    "completed": 15,
+    "all_criteria": 1,
+    "completed_speed_median": 0.10658966532878238,
+    "completed_max_lateral_median": 0.17809616029262543,
+    "completed_end_lateral_median": 0.1363530457019806,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": true,
+        "mean_speed_m_s": 0.10658966532878238,
+        "max_abs_lateral_m": 0.19117984175682068,
+        "all_criteria": false
+      },
+      {
+        "case_id": 1,
+        "completed": true,
+        "mean_speed_m_s": 0.10617061031578415,
+        "max_abs_lateral_m": 0.17073963582515717,
+        "all_criteria": false
+      },
+      {
+        "case_id": 2,
+        "completed": true,
+        "mean_speed_m_s": 0.10622822819426418,
+        "max_abs_lateral_m": 0.17707450687885284,
+        "all_criteria": false
+      },
+      {
+        "case_id": 3,
+        "completed": true,
+        "mean_speed_m_s": 0.10705237289918332,
+        "max_abs_lateral_m": 0.20721249282360077,
+        "all_criteria": false
+      },
+      {
+        "case_id": 4,
+        "completed": true,
+        "mean_speed_m_s": 0.10789208849994221,
+        "max_abs_lateral_m": 0.1888406127691269,
+        "all_criteria": false
+      },
+      {
+        "case_id": 5,
+        "completed": true,
+        "mean_speed_m_s": 0.10598173272627925,
+        "max_abs_lateral_m": 0.17809616029262543,
+        "all_criteria": false
+      },
+      {
+        "case_id": 6,
+        "completed": true,
+        "mean_speed_m_s": 0.10718742399219672,
+        "max_abs_lateral_m": 0.17904667556285858,
+        "all_criteria": false
+      },
+      {
+        "case_id": 7,
+        "completed": true,
+        "mean_speed_m_s": 0.10632151049828427,
+        "max_abs_lateral_m": 0.1883033961057663,
+        "all_criteria": false
+      },
+      {
+        "case_id": 8,
+        "completed": true,
+        "mean_speed_m_s": 0.10808752351112541,
+        "max_abs_lateral_m": 0.1885966658592224,
+        "all_criteria": true
+      },
+      {
+        "case_id": 9,
+        "completed": true,
+        "mean_speed_m_s": 0.10619021899369975,
+        "max_abs_lateral_m": 0.17754055559635162,
+        "all_criteria": false
+      },
+      {
+        "case_id": 10,
+        "completed": false,
+        "mean_speed_m_s": 0.1041991829966817,
+        "max_abs_lateral_m": 0.19865769147872925,
+        "all_criteria": false
+      },
+      {
+        "case_id": 11,
+        "completed": true,
+        "mean_speed_m_s": 0.10746305825760305,
+        "max_abs_lateral_m": 0.1679907590150833,
+        "all_criteria": false
+      },
+      {
+        "case_id": 12,
+        "completed": true,
+        "mean_speed_m_s": 0.10680365983041264,
+        "max_abs_lateral_m": 0.1927158683538437,
+        "all_criteria": false
+      },
+      {
+        "case_id": 13,
+        "completed": true,
+        "mean_speed_m_s": 0.10585152220272293,
+        "max_abs_lateral_m": 0.14662402868270874,
+        "all_criteria": false
+      },
+      {
+        "case_id": 14,
+        "completed": true,
+        "mean_speed_m_s": 0.10556031704147684,
+        "max_abs_lateral_m": 0.1586502641439438,
+        "all_criteria": false
+      },
+      {
+        "case_id": 15,
+        "completed": true,
+        "mean_speed_m_s": 0.10711488698584981,
+        "max_abs_lateral_m": 0.17358331382274628,
+        "all_criteria": false
+      }
+    ]
+  },
+  {
+    "model": "model_999",
+    "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_999.pt",
+    "completed": 14,
+    "all_criteria": 14,
+    "completed_speed_median": 0.11577387885395596,
+    "completed_max_lateral_median": 0.06426069140434265,
+    "completed_end_lateral_median": 0.010298390872776508,
+    "cases": [
+      {
+        "case_id": 0,
+        "completed": true,
+        "mean_speed_m_s": 0.11581579866235762,
+        "max_abs_lateral_m": 0.04655824601650238,
+        "all_criteria": true
+      },
+      {
+        "case_id": 1,
+        "completed": true,
+        "mean_speed_m_s": 0.11590195920901557,
+        "max_abs_lateral_m": 0.05952535942196846,
+        "all_criteria": true
+      },
+      {
+        "case_id": 2,
+        "completed": true,
+        "mean_speed_m_s": 0.11552405301059744,
+        "max_abs_lateral_m": 0.08233463019132614,
+        "all_criteria": true
+      },
+      {
+        "case_id": 3,
+        "completed": true,
+        "mean_speed_m_s": 0.11610495313900612,
+        "max_abs_lateral_m": 0.06242385506629944,
+        "all_criteria": true
+      },
+      {
+        "case_id": 4,
+        "completed": true,
+        "mean_speed_m_s": 0.1168073603040163,
+        "max_abs_lateral_m": 0.04760352894663811,
+        "all_criteria": true
+      },
+      {
+        "case_id": 5,
+        "completed": true,
+        "mean_speed_m_s": 0.11573195904555429,
+        "max_abs_lateral_m": 0.06609752774238586,
+        "all_criteria": true
+      },
+      {
+        "case_id": 6,
+        "completed": true,
+        "mean_speed_m_s": 0.115263520686026,
+        "max_abs_lateral_m": 0.0967119038105011,
+        "all_criteria": true
+      },
+      {
+        "case_id": 7,
+        "completed": true,
+        "mean_speed_m_s": 0.11616362020495467,
+        "max_abs_lateral_m": 0.04838383197784424,
+        "all_criteria": true
+      },
+      {
+        "case_id": 8,
+        "completed": false,
+        "mean_speed_m_s": 0.11520022054312755,
+        "max_abs_lateral_m": 0.1510426551103592,
+        "all_criteria": false
+      },
+      {
+        "case_id": 9,
+        "completed": true,
+        "mean_speed_m_s": 0.11560840927274513,
+        "max_abs_lateral_m": 0.05791205167770386,
+        "all_criteria": true
+      },
+      {
+        "case_id": 10,
+        "completed": true,
+        "mean_speed_m_s": 0.11515908679095783,
+        "max_abs_lateral_m": 0.042111724615097046,
+        "all_criteria": true
+      },
+      {
+        "case_id": 11,
+        "completed": true,
+        "mean_speed_m_s": 0.11545299440477437,
+        "max_abs_lateral_m": 0.10501741617918015,
+        "all_criteria": true
+      },
+      {
+        "case_id": 12,
+        "completed": false,
+        "mean_speed_m_s": 0.11825723697314369,
+        "max_abs_lateral_m": 0.07574149966239929,
+        "all_criteria": false
+      },
+      {
+        "case_id": 13,
+        "completed": true,
+        "mean_speed_m_s": 0.11477413037068679,
+        "max_abs_lateral_m": 0.0740283876657486,
+        "all_criteria": true
+      },
+      {
+        "case_id": 14,
+        "completed": true,
+        "mean_speed_m_s": 0.11683826364399841,
+        "max_abs_lateral_m": 0.0703272819519043,
+        "all_criteria": true
+      },
+      {
+        "case_id": 15,
+        "completed": true,
+        "mean_speed_m_s": 0.11604579327288295,
+        "max_abs_lateral_m": 0.07512858510017395,
+        "all_criteria": true
+      }
+    ]
+  }
+]

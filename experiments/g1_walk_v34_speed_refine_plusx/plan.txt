@@ -1,0 +1,7 @@
+v34: initialize actor and critic from v33 model499; fresh optimizer.
+Only speed reward x1.15 (4 ->4.6); target0.12m/s and width0.04 unchanged.
+Keep v33 mechanics, motor limits, observations, line/slip/posture/event rewards.
+PPO fixed LR1e-5, entropy0.0005, epochs2, clip0.1, 64 envs,1500 updates,120s horizon.
+Save every25 updates; after training evaluate250/499/750/999/1250/1499.
+Goal per case:120s completion, mean forward speed0.108..0.132m/s, maxabs lateral<=0.20m.
+Do not adopt merely by cohort median; retain baseline v33 model499 and examine all16 cases.

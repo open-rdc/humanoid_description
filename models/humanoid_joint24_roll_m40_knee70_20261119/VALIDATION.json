@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "snapshot": "/workspace/isaaclab/data_storage/humanoid_description/models/humanoid_joint24_roll_m40_knee70_20261119",
+  "verified_checksum_files": 47,
+  "usd_dependency_layers": 5,
+  "external_project_dependencies": [],
+  "runtime_material_assets": [
+    "OmniPBR.mdl"
+  ],
+  "verified_rigid_links": 58,
+  "total_mass_kg": 9.282282884349115,
+  "joint_limits_deg": {
+    "left_hip_motor_joint2": [
+      -39.999996185302734,
+      57.295772552490234
+    ],
+    "left_leg_joint2": [
+      -57.295772552490234,
+      57.295772552490234
+    ],
+    "left_leg_joint18": [
+      0.0,
+      69.99999237060547
+    ],
+    "right_hip_motor_joint2": [
+      -39.999996185302734,
+      57.295772552490234
+    ],
+    "right_leg_joint2": [
+      -57.295772552490234,
+      57.295772552490234
+    ],
+    "right_leg_joint18": [
+      0.0,
+      69.99999237060547
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "/workspace/isaaclab/data_storage/humanoid_description/records/v30_walking_evidence_20261202/summary.json",
+  "sha256": "d32e5bff14e623b043a69ef13aac3ccd153f58e8a0dd655723167c6f46029200",
+  "completed_cases": 15,
+  "total_cases": 16,
+  "forward_displacement_median_m": 14.812087059020996,
+  "mean_forward_speed_median_m_s": 0.12345120482584522,
+  "case_mean_tilt_median_deg": 7.3151950887515,
+  "evaluation": "same4 original grounded poses x4 prescribed conditions,120s,seed42; do not alter cohort",
+  "selection": "compare lateral deviation together with completion, forward progress and loaded foot slip; do not select by reward alone"
+}

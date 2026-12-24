@@ -1,0 +1,37 @@
+# Runtime outputs and full local experiment archives
+/logs/
+/records/
+/text/
+/.runtime/
+
+# Repeated historical model snapshots (the approved models/ copy is tracked)
+/experiments/**/model/
+/models/**/logs/
+
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Large generated packages and training checkpoints
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.webm
+
+# The deliberately selected small replay checkpoint
+!/artifacts/v35_selected/model_1250.pt
+
+# Credentials and local machine settings
+.env
+.env.*
+*.pem
+*.key

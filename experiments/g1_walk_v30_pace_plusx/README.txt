@@ -1,0 +1,10 @@
+v30 pace and damped recentering /2026-12-01
+Preserve v29 and initialize its actor/noise; fresh critic/optimizer.72 observations,model,motor,PD,limits,ground,reset variation and physical failure thresholds unchanged. Target forward speed0.12m/s. No external support or manual motor correction.
+Motivation:v29 fixed16-case120s screening survived16/16 but actual median speed0.182m/s,with median maximum lateral excursion0.294m. Prior forward reward remained high above target,while loaded-step bonuses incentivized cadence. This is a reward-design hypothesis,not a proven sole cause.
+Replace previous forward+velocity rewards with4*exp(-((COM_vx-0.12)/0.04)^2)*moving_gate*safe*load_bearing. Zero positive speed reward at rest/backward/in_air. Whole-body COM velocity is already present in policy observations; avoids introducing a hidden reward filter or changing input dimensions. Keep backward/stalled/time costs.
+Add overspeed costSmoothL1(max(COM_vx-0.14,0)/0.04). Half the discrete loaded-step bonuses(first0.5,later1);retain qualifying contact criteria,receiving-progress,milestone and failure events. No new survival reward.
+Damped reward-only lateral goal:vy_ref=clamp(-0.30*offset-0.5*COM_vy,+/-0.025)m/s;heading_ref=atan2(vy_ref,0.12). Inward gain/max speed lower thanv29;velocity damping brakes before crossing the line. Costs still use unbounded linear-tail line offset and existing slip/action/posture penalties. These references are rewards,not actuator commands.
+Prior actuator diagnostics:hip-roll near95% torque cap6.79%/10.22% of samples,RMS3.82/3.83Nm;cap7.5Nm. Loaded contact slip mean0.04285/0.03483m/s. These are simulation diagnostics,not hardware thermal/electrical qualification. Original report in logs/diagnostics/v29_control_review/report.json.
+500 updates at30s,500 at60s,500 at120s:1500 new updates. Half nominal/half mild initial/friction variation asv29. Evaluate speed,stalls,falls,lateral excursion,slip and torques after learning. Preserve all previous checkpoints.
+Run:bash experiments/g1_walk_v30_pace_plusx/train.sh
+Log:/tmp/humanoid_g1_walk_v30_pace_training.log

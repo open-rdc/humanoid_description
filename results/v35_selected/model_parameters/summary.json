@@ -1,0 +1,95 @@
+{
+  "selected_policy": "v35 model_1250.pt",
+  "usd": "/workspace/isaaclab/data_storage/humanoid_description/models/humanoid_joint24_roll_m40_knee_m10_70_20261122/usd/humanoid_joint24_original_preview.usda",
+  "units": {
+    "length": "m",
+    "mass": "kg",
+    "inertia": "kg*m^2"
+  },
+  "rigid_link_count": 58,
+  "total_mass_kg": 9.282282884349115,
+  "controlled_joint_count": 6,
+  "dimensions": [
+    {
+      "pose": "urdf_zero",
+      "geometry": "visual",
+      "length_x_m": 0.2446035027711294,
+      "width_y_m": 0.4000000059604645,
+      "height_z_m": 0.7406634942932402,
+      "min_x_m": -0.04500000178813934,
+      "min_y_m": -0.20000000298023224,
+      "min_z_m": -0.3226634891076361,
+      "max_x_m": 0.19960350098299007,
+      "max_y_m": 0.20000000298023224,
+      "max_z_m": 0.4180000051856041,
+      "mesh_vertices": 459282
+    },
+    {
+      "pose": "urdf_zero",
+      "geometry": "collision",
+      "length_x_m": 0.2446035027711294,
+      "width_y_m": 0.4000000059604645,
+      "height_z_m": 0.7406634942932402,
+      "min_x_m": -0.04500000178813934,
+      "min_y_m": -0.20000000298023224,
+      "min_z_m": -0.3226634891076361,
+      "max_x_m": 0.19960350098299007,
+      "max_y_m": 0.20000000298023224,
+      "max_z_m": 0.4180000051856041,
+      "mesh_vertices": 459282
+    },
+    {
+      "pose": "experiment_start_state0",
+      "geometry": "visual",
+      "length_x_m": 0.2480861060962608,
+      "width_y_m": 0.4000513020178996,
+      "height_z_m": 0.7367833220039364,
+      "min_x_m": -0.053534278605957726,
+      "min_y_m": -0.2000198120855333,
+      "min_z_m": -1.0703193760175367e-06,
+      "max_x_m": 0.1945518274903031,
+      "max_y_m": 0.20003148993236633,
+      "max_z_m": 0.7367822516845604,
+      "mesh_vertices": 459282
+    },
+    {
+      "pose": "experiment_start_state0",
+      "geometry": "collision",
+      "length_x_m": 0.2480861060962608,
+      "width_y_m": 0.4000513020178996,
+      "height_z_m": 0.7367833220039364,
+      "min_x_m": -0.053534278605957726,
+      "min_y_m": -0.2000198120855333,
+      "min_z_m": -1.0703193760175367e-06,
+      "max_x_m": 0.1945518274903031,
+      "max_y_m": 0.20003148993236633,
+      "max_z_m": 0.7367822516845604,
+      "mesh_vertices": 459282
+    }
+  ],
+  "reference_poses": {
+    "urdf_zero": "All enabled revolute angles0; waist_link transform identity. Dimensions are world-axis aligned mesh bounds: +X forward, Y lateral, Z up.",
+    "experiment_start_state0": {
+      "root_state": [
+        0.0,
+        0.0,
+        0.3148460388183594,
+        0.9999365210533142,
+        0.00021280399232637137,
+        -0.011261875741183758,
+        0.0002807456476148218
+      ],
+      "joint_positions_rad": {
+        "left_hip_motor_joint2": -0.0007093261228874326,
+        "right_hip_motor_joint2": -0.0009941142052412033,
+        "left_leg_joint2": 0.12076058983802795,
+        "right_leg_joint2": -0.12493755668401718,
+        "left_leg_joint18": 0.23678332567214966,
+        "right_leg_joint18": 0.23988458514213562
+      }
+    }
+  },
+  "com_convention": "com_x/y/z are in each rigid link local frame, not all in one world frame. Extra pose-labelled COM columns are converted to the common reference of that stated pose.",
+  "inertia_convention": "Ixx..Iyz are central inertia tensor components about each link COM, expressed in link-local axes. USD principal_I1..I3 are central principal moments; R(principalAxes) diag(I1,I2,I3) R^T gives link-axis tensor. Ixy/Ixz/Iyz are matrix off-diagonal entries, not unsigned geometric products.",
+  "scope": "Authored USD parameters, not experimental measurements or runtime recomputed PhysX aggregate values. Fixed-linked bodies remain individual USD links. Bounds from mesh vertices at stated pose, not inflated PhysX contact offsets."
+}

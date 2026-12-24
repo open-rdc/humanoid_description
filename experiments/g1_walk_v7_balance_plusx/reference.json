@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/unitreerobotics/unitree_rl_lab",
+  "commit": "4960b84732b0c2ec593dccbfe963fda1bcd7b1e3",
+  "references": [
+    {
+      "url": "https://github.com/unitreerobotics/unitree_rl_lab/blob/4960b84732b0c2ec593dccbfe963fda1bcd7b1e3/source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/robots/g1/29dof/velocity_env_cfg.py",
+      "sha256": "22deed51bf779bb9730cdbb48df3b098ec64dab15984942153f0073d40840b8f"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_rl_lab/blob/4960b84732b0c2ec593dccbfe963fda1bcd7b1e3/source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/mdp/rewards.py",
+      "sha256": "8a41249e85997414f759c56b990ebd8a9289f7d98c47e2fc70f54180e86d4ad3"
+    },
+    {
+      "url": "https://github.com/unitreerobotics/unitree_rl_lab/blob/4960b84732b0c2ec593dccbfe963fda1bcd7b1e3/source/unitree_rl_lab/unitree_rl_lab/tasks/locomotion/agents/rsl_rl_ppo_cfg.py",
+      "sha256": "0f15211f85adc84cf6586770dad448f080d579ea55b4f509aca20a36a11310f7"
+    }
+  ],
+  "model_snapshot": "humanoid_joint24_roll_m40_knee_m10_70_20261122",
+  "objective": "Bounded swing height, low lateral sway, alternating landing and stable load transfer",
+  "profile": "balance",
+  "physical_front_axis": "+X"
+}

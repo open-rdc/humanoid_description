@@ -1,0 +1,6 @@
+v33 source:v32 model499 actor and critic; fresh optimizer.
+Same rewards, model, motors, grounded reset distribution and target speed0.12m/s.
+Fixed LR1e-5, entropy0.0005, epochs2, clip0.1, 64 envs,1500 updates.
+Episode horizon120s from the start. Save every25 updates.
+After training evaluate six checkpoints on identical16 cases. Compare paired complete cohorts and failure durations against v32 model499 and v30.
+Do not adopt final checkpoint without evaluation; previous policies remain preserved.

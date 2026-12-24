@@ -1,0 +1,7 @@
+﻿joint_name,joint_type,enabled,body0,body1,axis_token,lower_deg,upper_deg,lower_rad,upper_rad
+left_hip_motor_joint2,PhysicsRevoluteJoint,True,/World/HumanoidRobot/left_hip_motor_link,/World/HumanoidRobot/left_hip_link,X,-39.999996185302734,57.295772552490234,-0.6981316342187046,0.9999998785147501
+left_leg_joint2,PhysicsRevoluteJoint,True,/World/HumanoidRobot/left_hip_motor_link2,/World/HumanoidRobot/RP_Hip_Base,Z,-57.295772552490234,57.295772552490234,-0.9999998785147501,0.9999998785147501
+left_leg_joint18,PhysicsRevoluteJoint,True,/World/HumanoidRobot/bearing_628ZZ2,/World/HumanoidRobot/RP_Calf_Link_cover_Inside_Left,Y,-10.0,69.99999237060547,-0.17453292519943295,1.2217303432379762
+right_hip_motor_joint2,PhysicsRevoluteJoint,True,/World/HumanoidRobot/right_hip_motor_link,/World/HumanoidRobot/right_hip_link,X,-39.999996185302734,57.295772552490234,-0.6981316342187046,0.9999998785147501
+right_leg_joint2,PhysicsRevoluteJoint,True,/World/HumanoidRobot/right_hip_motor_link2,/World/HumanoidRobot/RP_Hip_Base2,Z,-57.295772552490234,57.295772552490234,-0.9999998785147501,0.9999998785147501
+right_leg_joint18,PhysicsRevoluteJoint,True,/World/HumanoidRobot/bearing_628ZZ4,/World/HumanoidRobot/RP_Calf_Link_cover_Inside_Right,Y,-10.0,69.99999237060547,-0.17453292519943295,1.2217303432379762

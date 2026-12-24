@@ -1,0 +1,36 @@
+{
+  "description": "Fresh G1-inspired walking reset pose on the approved model; joint limits and model unchanged",
+  "joint_positions": {
+    "left_hip_motor_joint2": 0.0009293454234373013,
+    "right_hip_motor_joint2": -0.0005550157107240014,
+    "left_leg_joint2": 0.10167348658410665,
+    "right_leg_joint2": -0.10517130881758596,
+    "left_leg_joint18": 0.19743727862600072,
+    "right_leg_joint18": 0.20077611644797422
+  },
+  "model": "/workspace/isaaclab/data_storage/humanoid_description/experiments/g1_walk_v9_phase_plusx/model/usd/humanoid_joint24_original_preview.usda",
+  "nominal_waist_height_m": 0.31973692300236267,
+  "com_relative_to_waist": [
+    0.07226056793636848,
+    0.00023565612953397355,
+    0.07516077011198108
+  ],
+  "sole_centers_relative_to_waist": [
+    [
+      0.07308311470768707,
+      0.14329563768368572,
+      -0.31770973098762584
+    ],
+    [
+      0.07143836392856917,
+      -0.1428262796853639,
+      -0.3177110711720949
+    ]
+  ],
+  "initial_foot_clearance_m": 0.001,
+  "com_to_support_center_xy_m": [
+    -1.7138175964492852e-07,
+    9.771303730647077e-07
+  ],
+  "optimization_residual": 0.008936731253817472
+}

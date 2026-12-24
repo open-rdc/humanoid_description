@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "selected_policy": "v35/model_1250.pt",
+  "original_workspace_root": "/workspace/isaaclab/data_storage/humanoid_description",
+  "robot_model_usd": "models/humanoid_joint24_roll_m40_knee_m10_70_20261122/usd/humanoid_joint24_original_preview.usda",
+  "source_checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_1250.pt",
+  "source_checkpoint_sha256": "da2024ebc58b48e9cb2bb3195b4b5e29c6c497a02fc301b892e56cdf831536cc",
+  "source_task_config_sha256": "ab95f3ca54ea50c0ced8f8caf4b52bede238cf69b4a54bdf2bed5f3f1b9f2a3b",
+  "packaging_changes": "Policy bytes unchanged. Bundled metadata model/bank/stance paths adapted for replay packaging; physics, observations and control values unchanged.",
+  "files": {
+    "model_1250.pt": "da2024ebc58b48e9cb2bb3195b4b5e29c6c497a02fc301b892e56cdf831536cc",
+    "task_config.json": "69272761c377546bb64bcd83221bccc609a993c5af2ba7d8bf274b73df228ce8",
+    "landing_states.json": "b8458b891d9e7416782676f5b0d2f6cb898b6f400e92e7bc52d74a1dce0c8c59",
+    "stance.json": "b6a18904a4fe8d5ad6c7193c04312414b19cd16fc5b8b26700b4ccafb6c0527a"
+  }
+}

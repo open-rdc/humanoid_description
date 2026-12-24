@@ -1,0 +1,85 @@
+{
+  "model": "humanoid_joint24_roll_m40_knee_m10_70_20261122",
+  "joints": {
+    "left_hip_motor_joint2": {
+      "physics:lowerLimit": -39.999996185302734,
+      "physics:upperLimit": 57.295772552490234,
+      "physics:axis": "X"
+    },
+    "left_leg_joint2": {
+      "physics:lowerLimit": -57.295772552490234,
+      "physics:upperLimit": 57.295772552490234,
+      "physics:axis": "Z"
+    },
+    "left_leg_joint18": {
+      "physics:lowerLimit": -10.0,
+      "physics:upperLimit": 69.99999237060547,
+      "physics:axis": "Y"
+    },
+    "right_hip_motor_joint2": {
+      "physics:lowerLimit": -39.999996185302734,
+      "physics:upperLimit": 57.295772552490234,
+      "physics:axis": "X"
+    },
+    "right_leg_joint2": {
+      "physics:lowerLimit": -57.295772552490234,
+      "physics:upperLimit": 57.295772552490234,
+      "physics:axis": "Z"
+    },
+    "right_leg_joint18": {
+      "physics:lowerLimit": -10.0,
+      "physics:upperLimit": 69.99999237060547,
+      "physics:axis": "Y"
+    }
+  },
+  "feet": {
+    "RP_Calf_Foot": {
+      "mesh_vertices": 1782,
+      "minimum_world_z": -0.31873612318952055,
+      "local_bounds": [
+        [
+          -0.028399664908647558,
+          -0.00899345800280571,
+          -0.04664980247616768
+        ],
+        [
+          0.01927414722740648,
+          0.03099345788359642,
+          0.012116535566747189
+        ]
+      ],
+      "physics_attributes": {}
+    },
+    "RP_Calf_Foot2": {
+      "mesh_vertices": 1782,
+      "minimum_world_z": -0.31873692300236267,
+      "local_bounds": [
+        [
+          -0.02839966490864753,
+          -0.008993458002805708,
+          -0.04664980247616762
+        ],
+        [
+          0.01927414722740651,
+          0.030993457883596417,
+          0.012116535566747244
+        ]
+      ],
+      "physics_attributes": {}
+    }
+  },
+  "nominal_pose": {
+    "left_hip_motor_joint2": 0.0009293454234373013,
+    "right_hip_motor_joint2": -0.0005550157107240014,
+    "left_leg_joint2": 0.10167348658410665,
+    "right_leg_joint2": -0.10517130881758596,
+    "left_leg_joint18": 0.19743727862600072,
+    "right_leg_joint18": 0.20077611644797422
+  },
+  "sole_height_difference_m": 7.998128421227158e-07,
+  "notes": [
+    "Both hip roll numeric limits -40..57.3 deg are the user-adopted configuration; no mirror symmetry assumption or axis changes.",
+    "Ground contact material is shared by both feet in the environment.",
+    "Slight nominal joint angle differences are intentional COM/sole alignment; knee angles differ by about 0.19 degrees."
+  ]
+}

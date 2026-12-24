@@ -1,0 +1,192 @@
+{
+  "protocol": "protocol.json",
+  "checkpoint": "logs/rsl_rl/humanoid_6dof_g1_walk_v35_recovery_refine_plusx/2026-12-05_13-18-16_073821/model_1250.pt",
+  "selection16": {
+    "cases": 16,
+    "completed_120s": 16,
+    "all_three_goals": 16,
+    "failed_cases": [],
+    "all_available": {
+      "cases": 16,
+      "duration_s": {
+        "median": 119.98333333333333,
+        "min": 119.98333333333333,
+        "max": 119.98333333333333
+      },
+      "forward_displacement_m": {
+        "median": 14.713414669036865,
+        "min": 14.607415199279785,
+        "max": 14.874918937683105
+      },
+      "mean_forward_displacement_speed_m_s": {
+        "median": 0.12262882068929183,
+        "min": 0.12174536907303612,
+        "max": 0.12397487654687961
+      },
+      "com_mae_after2s_m_s": {
+        "median": 0.008627341120397829,
+        "min": 0.00804351152416508,
+        "max": 0.009058093827786084
+      },
+      "com_tracking_band_after2s_pct": {
+        "median": 74.08898305084745,
+        "min": 70.31073446327683,
+        "max": 76.9774011299435
+      },
+      "max_abs_lateral_m": {
+        "median": 0.162228025496006,
+        "min": 0.1352316290140152,
+        "max": 0.18062128126621246
+      },
+      "mean_torso_tilt_deg": {
+        "median": 8.423842911981744,
+        "min": 8.376289339914374,
+        "max": 8.440306384038273
+      },
+      "max_torso_tilt_deg": {
+        "median": 11.345871925354004,
+        "min": 10.969590187072754,
+        "max": 11.756746292114258
+      }
+    },
+    "completed_only": {
+      "cases": 16,
+      "duration_s": {
+        "median": 119.98333333333333,
+        "min": 119.98333333333333,
+        "max": 119.98333333333333
+      },
+      "forward_displacement_m": {
+        "median": 14.713414669036865,
+        "min": 14.607415199279785,
+        "max": 14.874918937683105
+      },
+      "mean_forward_displacement_speed_m_s": {
+        "median": 0.12262882068929183,
+        "min": 0.12174536907303612,
+        "max": 0.12397487654687961
+      },
+      "com_mae_after2s_m_s": {
+        "median": 0.008627341120397829,
+        "min": 0.00804351152416508,
+        "max": 0.009058093827786084
+      },
+      "com_tracking_band_after2s_pct": {
+        "median": 74.08898305084745,
+        "min": 70.31073446327683,
+        "max": 76.9774011299435
+      },
+      "max_abs_lateral_m": {
+        "median": 0.162228025496006,
+        "min": 0.1352316290140152,
+        "max": 0.18062128126621246
+      },
+      "mean_torso_tilt_deg": {
+        "median": 8.423842911981744,
+        "min": 8.376289339914374,
+        "max": 8.440306384038273
+      },
+      "max_torso_tilt_deg": {
+        "median": 11.345871925354004,
+        "min": 10.969590187072754,
+        "max": 11.756746292114258
+      }
+    }
+  },
+  "confirmation24": {
+    "cases": 24,
+    "completed_120s": 22,
+    "all_three_goals": 22,
+    "failed_cases": [
+      7,
+      16
+    ],
+    "all_available": {
+      "cases": 24,
+      "duration_s": {
+        "median": 119.98333333333333,
+        "min": 52.25,
+        "max": 119.98333333333333
+      },
+      "forward_displacement_m": {
+        "median": 14.70664119720459,
+        "min": 6.124966144561768,
+        "max": 14.862306594848633
+      },
+      "mean_forward_displacement_speed_m_s": {
+        "median": 0.12272862862143058,
+        "min": 0.11722423243180416,
+        "max": 0.12386975909027892
+      },
+      "com_mae_after2s_m_s": {
+        "median": 0.00854941951405615,
+        "min": 0.008014557992776403,
+        "max": 0.015116571667505335
+      },
+      "com_tracking_band_after2s_pct": {
+        "median": 74.2725988700565,
+        "min": 70.73446327683615,
+        "max": 77.76836158192091
+      },
+      "max_abs_lateral_m": {
+        "median": 0.15916473418474197,
+        "min": 0.13188821077346802,
+        "max": 0.3092441260814667
+      },
+      "mean_torso_tilt_deg": {
+        "median": 8.397155220848411,
+        "min": 8.372098487054231,
+        "max": 8.469162755966947
+      },
+      "max_torso_tilt_deg": {
+        "median": 11.235625267028809,
+        "min": 10.887738227844238,
+        "max": 50.21728515625
+      }
+    },
+    "completed_only": {
+      "cases": 22,
+      "duration_s": {
+        "median": 119.98333333333333,
+        "min": 119.98333333333333,
+        "max": 119.98333333333333
+      },
+      "forward_displacement_m": {
+        "median": 14.725389957427979,
+        "min": 14.561038970947266,
+        "max": 14.862306594848633
+      },
+      "mean_forward_displacement_speed_m_s": {
+        "median": 0.12272862862143058,
+        "min": 0.12135884681995221,
+        "max": 0.12386975909027892
+      },
+      "com_mae_after2s_m_s": {
+        "median": 0.00851035191037687,
+        "min": 0.008014557992776403,
+        "max": 0.009705115505017993
+      },
+      "com_tracking_band_after2s_pct": {
+        "median": 74.35734463276836,
+        "min": 70.73446327683615,
+        "max": 77.76836158192091
+      },
+      "max_abs_lateral_m": {
+        "median": 0.1583339348435402,
+        "min": 0.13188821077346802,
+        "max": 0.19978713989257812
+      },
+      "mean_torso_tilt_deg": {
+        "median": 8.394730360864152,
+        "min": 8.372098487054231,
+        "max": 8.45158991348741
+      },
+      "max_torso_tilt_deg": {
+        "median": 11.225054264068604,
+        "min": 10.887738227844238,
+        "max": 11.612383842468262
+      }
+    }
+  },
+  "scope": "separate selection and new evaluation sets; training-bank poses; fixed cases one rollout each; failures retained; post2s metrics cover available time only"
+}

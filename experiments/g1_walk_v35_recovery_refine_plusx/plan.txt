@@ -1,0 +1,5 @@
+v35: v34 model999 actor and critic; same rewards/target0.12/model/motors.
+Fixed LR5e-6,120s horizon,1500 updates,64 envs.
+Env IDs mod8=3 focus original grounded pose15 without yaw/velocity jitter:8 envs total;4 nominal and4 friction1.1. Other56 envs retain random original bank and inherited perturbations.
+Save25; after learning evaluate6 checkpoints on same16 cases, then rerun baseline friction/yaw diagnostic grid.
+Selection: all16 complete120s, percase mean speed0.108..0.132 and max lateral<=0.20m. Baseline retained.

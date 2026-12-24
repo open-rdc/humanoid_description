@@ -1,0 +1,6 @@
+v32: same v31 reward, v30 actor AND critic; fresh optimizer.
+Fixed LR3e-5, 2 epochs, clip0.1, entropy0.001.
+1500 PPO updates, 64 environments, 30/60/120s horizons.
+After training, evaluate stage checkpoints499/999/1499 against identical16 cases.
+Do not adopt by training reward alone; compare completion, progress, line deviation, slip.
+Baseline v30 retained.

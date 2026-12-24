@@ -1,0 +1,380 @@
+{
+  "resume_from": null,
+  "actor_initialized_from": "/workspace/isaaclab/data_storage/humanoid_description/logs/rsl_rl/humanoid_6dof_g1_walk_v34_speed_refine_plusx/2026-12-04_11-58-08_368627/model_999.pt",
+  "model_total_mass_kg": 9.282283782958984,
+  "task_version": "g1_walk_v35_recovery_refine_plusx",
+  "task_mode": "g1",
+  "reward_time_scaling": "rates_times_dt_plus_loaded_steps_and_one_time_milestone",
+  "observation_normalization": false,
+  "model_usd": "models/humanoid_joint24_roll_m40_knee_m10_70_20261122/usd/humanoid_joint24_original_preview.usda",
+  "body_mass_properties_assumption": "approved_snapshot_copied_current_mass_COM_inertia",
+  "observation_space": 72,
+  "motor_driver": "GDS68",
+  "seed": 42,
+  "initial_pitch_deg": 0.0,
+  "nominal_joint_positions_rad": {
+    "left_hip_motor_joint2": 0.0009293454234373013,
+    "right_hip_motor_joint2": -0.0005550157107240014,
+    "left_leg_joint2": 0.10167348658410665,
+    "right_leg_joint2": -0.10517130881758596,
+    "left_leg_joint18": 0.19743727862600072,
+    "right_leg_joint18": 0.20077611644797422
+  },
+  "standing_gravity_compensation_nm": {
+    "left_hip_motor_joint2": 0.0,
+    "right_hip_motor_joint2": 0.0,
+    "left_leg_joint2": 0.0,
+    "right_leg_joint2": 0.0,
+    "left_leg_joint18": 0.0,
+    "right_leg_joint18": 0.0
+  },
+  "stance_file": "experiments/g1_walk_v24_sustain_plusx/stance.json",
+  "initial_waist_height_m": 0.31973692300236267,
+  "initial_foot_clearance_m": 0.001,
+  "controlled_joints": [
+    "left_hip_motor_joint2",
+    "right_hip_motor_joint2",
+    "left_leg_joint2",
+    "right_leg_joint2",
+    "left_leg_joint18",
+    "right_leg_joint18"
+  ],
+  "gait_period_s": 0.8,
+  "target_forward_velocity": 0.0,
+  "action_scale": [
+    0.6,
+    0.6,
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "action_filter_alpha": 0.35,
+  "max_target_speed": 2.5,
+  "pd_gains": {
+    "stiffness": 60.0,
+    "damping": 0.2
+  },
+  "physics_dt": 0.0020833333333333333,
+  "decimation": 8,
+  "sole_support_vertex_counts": [
+    876,
+    876
+  ],
+  "sole_support_height_validation_max_error_m": 0.0,
+  "event_reward_weights": {
+    "first_loaded_step": 0.5,
+    "second_loaded_step": 1.0,
+    "physical_failure": 2.0,
+    "timeout_cost": 0.5,
+    "third_loaded_step": 1.0,
+    "fourth_loaded_step": 1.0,
+    "receiving_progress_max_per_step": 0.15,
+    "four_step_milestone_bonus": 4.0
+  },
+  "event_rewards_scaled_by_dt": false,
+  "g1_profile": "sustain",
+  "reward_reference_commit": "4960b84732b0c2ec593dccbfe963fda1bcd7b1e3",
+  "reward_weights": {
+    "flat_orientation": 1.0,
+    "angular_velocity": 0.05,
+    "vertical_velocity": 1.0,
+    "height": 5.0,
+    "feet_slide": 3.0,
+    "action_rate": 0.01,
+    "joint_velocity": 0.0005,
+    "time_cost": 0.05,
+    "forward_progress": 0.5,
+    "expected_clearance": 0.15
+  },
+  "physical_front_axis": "+X",
+  "forward_axis_sign": 1.0,
+  "fresh_training": false,
+  "legacy_reward_terms_used": false,
+  "contact_material": {
+    "static_friction": 1.0,
+    "dynamic_friction": 0.8,
+    "restitution": 0.0,
+    "friction_combine_mode": "average",
+    "restitution_combine_mode": "average"
+  },
+  "sole_material_readback": {
+    "shape_indices": [
+      53,
+      57
+    ],
+    "before": [
+      [
+        0.5,
+        0.5,
+        0.0
+      ],
+      [
+        0.5,
+        0.5,
+        0.0
+      ]
+    ],
+    "after": [
+      [
+        1.0,
+        0.800000011920929,
+        0.0
+      ],
+      [
+        1.0,
+        0.800000011920929,
+        0.0
+      ]
+    ],
+    "verified_env_count": 64
+  },
+  "symmetry_settings": {
+    "use_data_augmentation": false,
+    "use_mirror_loss": true,
+    "data_augmentation_func": "humanoid_line_walk_task:line_symmetry_augmentation",
+    "mirror_loss_coeff": 0.05
+  },
+  "support_during_learning": false,
+  "bounded_actor_mean": true,
+  "task_objective": "same v34 rewards with pose15 practice at120s",
+  "straight_walk": true,
+  "straight_walk_settings": {
+    "target_forward_m_s": 0.12,
+    "forward_rate_weight": 2.0,
+    "velocity_tracking_weight": 1.0,
+    "lateral_velocity_weight": 2.0,
+    "lateral_velocity_scale_m_s": 0.15,
+    "lateral_offset_weight": 0.5,
+    "lateral_offset_scale_m": 0.3,
+    "heading_weight": 0.5,
+    "backward_weight": 1.0,
+    "stalled_weight": 0.25,
+    "stalled_grace_s": 2.0,
+    "external_support": false
+  },
+  "track_line": true,
+  "line_walk_settings": {
+    "target_forward_m_s": 0.12,
+    "observation_space": 72,
+    "line_offset_observation_scale_m": 0.3,
+    "line_offset_cost_scale_m": 0.15,
+    "line_offset_cost_weight": 0.5,
+    "heading_cost_scale_rad": 0.25,
+    "heading_cost_weight": 0.5,
+    "loaded_slip_scale_m_s": 0.06,
+    "loaded_slip_weight": 0.4,
+    "elapsed_observation_cap_s": 20.0,
+    "external_support": false,
+    "horizons_s": [
+      20.0,
+      40.0,
+      60.0
+    ]
+  },
+  "robust_walk": true,
+  "robust_walk_settings": {
+    "target_forward_m_s": 0.12,
+    "observation_space": 72,
+    "nominal_env_fraction": 0.5,
+    "robot_friction_factor_range": [
+      0.9,
+      1.1
+    ],
+    "ground_material_unchanged": true,
+    "initial_yaw_range_deg": [
+      -1.0,
+      1.0
+    ],
+    "initial_horizontal_velocity_range_m_s": [
+      -0.01,
+      0.01
+    ],
+    "initial_joint_velocity_range_rad_s": [
+      -0.02,
+      0.02
+    ],
+    "external_support": false,
+    "horizons_s": [
+      60.0,
+      90.0,
+      120.0
+    ]
+  },
+  "robust_material_readback": {
+    "factor_min": 0.8999999761581421,
+    "factor_max": 1.100000023841858,
+    "verified_readback": true,
+    "robot_shapes_scaled": true,
+    "ground_unchanged": true
+  },
+  "recenter_walk": true,
+  "recenter_walk_settings": {
+    "target_forward_m_s": 0.12,
+    "offset_scale_m": 0.1,
+    "offset_weight": 0.8,
+    "inward_gain_per_s": 0.4,
+    "max_inward_speed_m_s": 0.03,
+    "lateral_tracking_scale_m_s": 0.04,
+    "lateral_tracking_weight": 1.0,
+    "heading_tracking_scale_rad": 0.2,
+    "heading_tracking_weight": 0.75,
+    "offset_observation_limit_m": 3.0,
+    "observation_space": 72,
+    "external_support": false,
+    "motor_feedback_changed": false,
+    "horizons_s": [
+      30.0,
+      60.0,
+      120.0
+    ]
+  },
+  "pace_walk": true,
+  "pace_walk_settings": {
+    "target_forward_m_s": 0.12,
+    "com_speed_tracking_weight": 4.0,
+    "com_speed_tracking_width_m_s": 0.04,
+    "overspeed_grace_m_s": 0.02,
+    "overspeed_scale_m_s": 0.04,
+    "loaded_step_bonus_scale": 0.5,
+    "inward_gain_per_s": 0.3,
+    "lateral_velocity_damping": 0.5,
+    "max_inward_speed_m_s": 0.025,
+    "velocity_source": "whole_body_COM_existing_policy_observation",
+    "observation_space": 72,
+    "external_support": false,
+    "motor_feedback_changed": false,
+    "horizons_s": [
+      30.0,
+      60.0,
+      120.0
+    ]
+  },
+  "reward_weight_scope": "v30 pace reward plus v31 incremental line costs;see line_refine_walk_settings",
+  "line_refine_walk": true,
+  "line_refine_walk_settings": {
+    "offset_cost_multiplier": 1.25,
+    "lateral_velocity_cost_multiplier": 1.1,
+    "heading_cost_multiplier": 1.1,
+    "target_forward_m_s": 0.12,
+    "reference_targets_changed": false,
+    "motor_feedback_changed": false,
+    "external_support": false,
+    "base_variant": "g1_walk_v30_pace_plusx"
+  },
+  "conservative_refine": true,
+  "conservative_ppo_settings": {
+    "learning_rate": 5e-06,
+    "schedule": "fixed",
+    "epochs": 2,
+    "clip_param": 0.1,
+    "entropy_coef": 0.0005,
+    "critic_initialization": "v34 model999 checkpoint",
+    "optimizer": "fresh"
+  },
+  "stability_refine": true,
+  "speed_refine": true,
+  "speed_refine_settings": {
+    "speed_reward_multiplier": 1.15,
+    "effective_speed_reward_weight": 4.6,
+    "target_forward_m_s": 0.12,
+    "width_m_s": 0.04,
+    "other_rewards_changed": false,
+    "motor_feedback_changed": false,
+    "external_support": false
+  },
+  "recovery_refine": true,
+  "recovery_refine_settings": {
+    "focused_pose_index": 15,
+    "focus_env_modulus": 8,
+    "focus_env_remainder": 3,
+    "focus_fraction_64envs": 0.125,
+    "focus_yaw_deg": 0.0,
+    "focus_velocity_jitter": false,
+    "rewards_changed": false,
+    "motor_feedback_changed": false,
+    "external_support": false
+  },
+  "episode_length_s": 120.0,
+  "reset_distribution": "7/8 original bank;1/8 pose15 zero jitter; inherited materials",
+  "max_iterations": 1500,
+  "num_envs": 64,
+  "landing_states_file": "artifacts/v35_selected/landing_states.json",
+  "landing_task_settings": {
+    "episode_length_s": 6.0,
+    "load_ramp_s": 1.0,
+    "action_scale": [
+      0.6,
+      0.6,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "torque_cap_nm": 7.5,
+    "support_during_learning": false,
+    "reset_distribution": "original_grounded_bank_only",
+    "task_goal": "continue alternating loaded walking for6s without goal-triggered reset",
+    "success_is_walking": false,
+    "controller": "measured-load static motor feedforward EMA 0.2 plus bounded hip-roll load feedback",
+    "feedback_gain_rad_per_share": 0.12,
+    "feedback_limit_rad": 0.06,
+    "actor_initialization": "v23 actor retained;2 new input columns zero; critic/optimizer fresh",
+    "bounded_actor_mean": true,
+    "fresh_training": false,
+    "observation_space": 69,
+    "min_air_s": 0.05,
+    "min_peak_clearance_m": 0.004,
+    "min_supported_clear_air_s": 0.03333333333333333,
+    "min_foot_advance_m": 0.01,
+    "min_body_advance_m": 0.005,
+    "min_foot_lead_m": -0.005,
+    "max_stance_slip_per_swing_m": 0.02,
+    "receiving_load_min_body_weight": 0.35,
+    "receiving_load_share_min": 0.4,
+    "receiving_slip_max_m_s": 0.06,
+    "receiving_hold_s": 0.05,
+    "pending_max_age_s": 0.25,
+    "pending_max_slide_m": 0.01,
+    "post_second_hold_s": 0.1,
+    "post_first_controller_target_share": 0.7,
+    "source_task_share_before_first_step": 0.85,
+    "legacy_policy_command_m_s": 0.0,
+    "forward_reward_target_m_s": 0.05,
+    "max_steps": 10000,
+    "receiving_progress_bonus_per_step": 0.15,
+    "early_success_termination": false,
+    "four_step_milestone_one_time": true,
+    "horizon_s": 6.0
+  },
+  "initial_noise_std": [
+    0.16539691388607025,
+    0.17549389600753784,
+    0.12761546671390533,
+    0.14038315415382385,
+    0.19105404615402222,
+    0.2010653167963028
+  ],
+  "entropy_coef": 0.005,
+  "actor_source_checkpoint": "/workspace/isaaclab/data_storage/humanoid_description/logs/rsl_rl/humanoid_6dof_g1_walk_v34_speed_refine_plusx/2026-12-04_11-58-08_368627/model_999.pt",
+  "actor_source_sha256": "d5e5037e13632b01a3ffd18a0fa0a3a1a1a9e2bd0bcdf5c2e24371586ff7f350",
+  "critic_initialized_from": "/workspace/isaaclab/data_storage/humanoid_description/logs/rsl_rl/humanoid_6dof_g1_walk_v34_speed_refine_plusx/2026-12-04_11-58-08_368627/model_999.pt",
+  "horizon_curriculum": [
+    {
+      "updates": 500,
+      "horizon_s": 120.0
+    },
+    {
+      "updates": 500,
+      "horizon_s": 120.0
+    },
+    {
+      "updates": 500,
+      "horizon_s": 120.0
+    }
+  ],
+  "elapsed_observation": "elapsed/6 capped at20/6;line offset observation retained to+/-3m",
+  "rewards_changed": true,
+  "domain_randomization": "half nominal robot materials;quarter0.9 friction;quarter1.1 friction;fixed ground",
+  "curriculum_stage": 3
+}

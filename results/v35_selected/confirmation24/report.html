@@ -1,0 +1,37 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>v35歩行確認実験</title><style>body{max-width:1100px;margin:30px auto;font:16px/1.7 sans-serif;padding:16px}img{width:100%}pre{white-space:pre-wrap}</style><h1>v35歩行確認実験</h1><pre>v35歩行動作の確認実験
+固定モデル:model_1250.pt。追加学習なし。seed42、平地、外部支持なし、制御60Hz/物理480Hz、時間上限120s(終端記録119.983s)。
+
+評価の区別
+既存16ケースはモデル選択に使用済み。新24ケースは結果を見る前にprotocol.jsonへ固定した条件で、初期姿勢1,2,4,6,9,12×通常/向き±0.5度/ロボット摩擦±5%/両方。床設定は固定。姿勢は評価には新しいが、学習バンク由来。各1回の決定的試行であり独立ランダム試験ではない。
+新24ケースでの再選択・追加学習は行っていない。結果を見て調整すれば、この集合も以後は開発用となる。
+
+新24ケース結果
+120秒完走:22/24。3条件同時達成:22/24。未完走ID:[7, 16]。
+3条件は完走、各ケースの前進変位/時間が0.108〜0.132m/s、歩行中の最大絶対横ずれ&lt;=0.20m。
+
+速度の指標
+・前進変位/時間:胴体基準点の初期前方への変位÷継続時間。累積経路長ではない。
+・COM速度:全身質量重心速度の初期前方成分。MAE=mean(abs(v-0.12))、RMSE=sqrt(mean((v-0.12)^2))。
+・時間内追従率=100*mean(abs(v-0.12)&lt;=0.012)。目標帯0.108〜0.132m/sに入ったサンプルの割合。『平均速度が目標範囲内』とは異なる。
+・主な瞬間速度指標は開始2秒以降〜終了まで。全区間の値もCSVに併記。早期終了はその時点までの値なので、必ず継続時間と併記。失敗を消していない。
+・0.5秒移動平均は図の表示だけ。瞬間追従率/MAE/RMSEに平滑化を使わない。
+
+新24ケースの全利用可能サンプルに基づくケース値の中央値
+COM速度MAE(2秒以降):0.008549m/s。
+時間内追従率(2秒以降):74.27%。
+平均前進速度:0.122729m/s。
+完走ケースのみの集計はsummary.jsonのcompleted_onlyを参照。未完走を含めた中央値を120秒歩行の保証として扱わない。
+
+接地と姿勢
+接触フラグは力ノルム&gt;1Nの判定。左右のみ接触/両足接触/両足フラグOFFの割合を記録。Fzは60Hzの保存値で、体重支持の連続的な力積検証ではない。足裏高さは衝突形状の最下点。
+滑りはFz&gt;10Nかつ接触点有効なサンプルで集計。遊脚速度を混ぜない。
+合成傾斜角は鉛直からの傾き。新規計測ではrootリンクのquaternionと符号付きroll/pitch/yawも保存。高さはroot基準点で、ロボット全高ではない。実IMU計測ではなくシミュレータ状態。
+左右接地が交代し、足が離地・再接地し、継続的な前進と姿勢維持が同時に確認されるかを評価する。着地フラグ切替数を人が数える歩数と同一視しない。
+
+保存物
+case_summary.csv:既存16と新24の各ケース集計。データセット列で区別。
+selection16_timeseries.csv:既存16ケースの主要時系列。
+confirmation_timeseries.csv:新24の主要時系列。元の全項目はnew24/trajectories.csv。
+summary.json:全ケース/完走のみを分けた集計。protocol.json:事前固定条件。
+図はPNG/PDF/SVG。代表例は事前にcase0(通常条件・姿勢1)とし、結果で選んでいない。
+</pre><h2>新24ケースの一覧</h2><table border="1" cellpadding="5"><tr><th>ID</th><th>姿勢</th><th>条件</th><th>継続秒</th><th>平均速度m/s</th><th>最大横ずれcm</th><th>時間内追従率%</th><th>終了理由</th></tr><tr><td>0</td><td>1</td><td>nominal</td><td>119.98</td><td>0.1214</td><td>16.0</td><td>73.9</td><td>時間上限</td></tr><tr><td>1</td><td>2</td><td>nominal</td><td>119.98</td><td>0.1233</td><td>15.6</td><td>74.4</td><td>時間上限</td></tr><tr><td>2</td><td>4</td><td>nominal</td><td>119.98</td><td>0.1222</td><td>15.2</td><td>73.7</td><td>時間上限</td></tr><tr><td>3</td><td>6</td><td>nominal</td><td>119.98</td><td>0.1235</td><td>14.0</td><td>75.1</td><td>時間上限</td></tr><tr><td>4</td><td>9</td><td>nominal</td><td>119.98</td><td>0.1233</td><td>15.5</td><td>74.2</td><td>時間上限</td></tr><tr><td>5</td><td>12</td><td>nominal</td><td>119.98</td><td>0.1224</td><td>15.9</td><td>76.2</td><td>時間上限</td></tr><tr><td>6</td><td>1</td><td>yaw_half_degree</td><td>119.98</td><td>0.1217</td><td>15.8</td><td>76.2</td><td>時間上限</td></tr><tr><td>7</td><td>2</td><td>yaw_half_degree</td><td>52.25</td><td>0.1172</td><td>30.9</td><td>72.0</td><td>height_fail</td></tr><tr><td>8</td><td>4</td><td>yaw_half_degree</td><td>119.98</td><td>0.1230</td><td>14.9</td><td>75.6</td><td>時間上限</td></tr><tr><td>9</td><td>6</td><td>yaw_half_degree</td><td>119.98</td><td>0.1217</td><td>14.9</td><td>77.8</td><td>時間上限</td></tr><tr><td>10</td><td>9</td><td>yaw_half_degree</td><td>119.98</td><td>0.1220</td><td>18.0</td><td>73.7</td><td>時間上限</td></tr><tr><td>11</td><td>12</td><td>yaw_half_degree</td><td>119.98</td><td>0.1232</td><td>15.7</td><td>74.5</td><td>時間上限</td></tr><tr><td>12</td><td>1</td><td>robot_friction_5pct</td><td>119.98</td><td>0.1234</td><td>16.3</td><td>72.7</td><td>時間上限</td></tr><tr><td>13</td><td>2</td><td>robot_friction_5pct</td><td>119.98</td><td>0.1214</td><td>14.9</td><td>77.0</td><td>時間上限</td></tr><tr><td>14</td><td>4</td><td>robot_friction_5pct</td><td>119.98</td><td>0.1239</td><td>16.5</td><td>71.3</td><td>時間上限</td></tr><tr><td>15</td><td>6</td><td>robot_friction_5pct</td><td>119.98</td><td>0.1228</td><td>15.3</td><td>74.4</td><td>時間上限</td></tr><tr><td>16</td><td>9</td><td>robot_friction_5pct</td><td>67.07</td><td>0.1238</td><td>19.9</td><td>71.0</td><td>knee_fail</td></tr><tr><td>17</td><td>12</td><td>robot_friction_5pct</td><td>119.98</td><td>0.1225</td><td>18.7</td><td>75.0</td><td>時間上限</td></tr><tr><td>18</td><td>1</td><td>yaw_and_friction</td><td>119.98</td><td>0.1223</td><td>20.0</td><td>76.1</td><td>時間上限</td></tr><tr><td>19</td><td>2</td><td>yaw_and_friction</td><td>119.98</td><td>0.1227</td><td>13.2</td><td>76.2</td><td>時間上限</td></tr><tr><td>20</td><td>4</td><td>yaw_and_friction</td><td>119.98</td><td>0.1230</td><td>16.9</td><td>72.9</td><td>時間上限</td></tr><tr><td>21</td><td>6</td><td>yaw_and_friction</td><td>119.98</td><td>0.1231</td><td>15.9</td><td>70.7</td><td>時間上限</td></tr><tr><td>22</td><td>9</td><td>yaw_and_friction</td><td>119.98</td><td>0.1218</td><td>18.5</td><td>71.5</td><td>時間上限</td></tr><tr><td>23</td><td>12</td><td>yaw_and_friction</td><td>119.98</td><td>0.1228</td><td>17.1</td><td>74.2</td><td>時間上限</td></tr></table><p><a href="01_duration_distance.pdf">PDF</a></p><img src="01_duration_distance.png" alt="01_duration_distance"><p><a href="02_speed_all_cases.pdf">PDF</a></p><img src="02_speed_all_cases.png" alt="02_speed_all_cases"><p><a href="03_speed_example.pdf">PDF</a></p><img src="03_speed_example.png" alt="03_speed_example"><p><a href="04_contact_example.pdf">PDF</a></p><img src="04_contact_example.png" alt="04_contact_example"><p><a href="05_lateral_posture.pdf">PDF</a></p><img src="05_lateral_posture.png" alt="05_lateral_posture"></html>

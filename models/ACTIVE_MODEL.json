@@ -1,0 +1,8 @@
+{
+  "snapshot": "humanoid_joint24_roll_m40_knee_m10_70_20261122",
+  "model": "humanoid_joint24_roll_m40_knee_m10_70_20261122/MODEL.json",
+  "urdf": "humanoid_joint24_roll_m40_knee_m10_70_20261122/urdf/humanoid_joint24_original.urdf",
+  "usd": "humanoid_joint24_roll_m40_knee_m10_70_20261122/usd/from_original_joint24/humanoid_joint24_original.usd",
+  "physical_front_axis": "+X",
+  "axis_note": "Both knees -10..70 deg; original zero and axes unchanged. Forward +X."
+}

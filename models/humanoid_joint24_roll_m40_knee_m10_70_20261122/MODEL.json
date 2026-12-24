@@ -1,0 +1,94 @@
+{
+  "status": "user_approved_model_snapshot",
+  "saved_at": "2026-11-22",
+  "source_structure_commit": "c8149cc",
+  "urdf": "urdf/humanoid_joint24_original.urdf",
+  "usd": "usd/from_original_joint24/humanoid_joint24_original.usd",
+  "preview_usd": "usd/humanoid_joint24_original_preview.usda",
+  "knee_pivot": "joint24 position; controlled by leg_joint18 names",
+  "zero_pose": "original URDF zero, no angular offset",
+  "front_axis": "+X",
+  "joint_limits": {
+    "left_hip_motor_joint2": {
+      "lower_deg": -40.0,
+      "upper_deg": 57.29577636718765,
+      "axis_local": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    "left_leg_joint2": {
+      "lower_deg": -57.29577636718765,
+      "upper_deg": 57.29577636718765,
+      "axis_local": [
+        -5.4746394037287e-08,
+        -1.2525082583484e-07,
+        0.99999999999999
+      ]
+    },
+    "left_leg_joint18": {
+      "lower_deg": -10.0,
+      "upper_deg": 70.00000000000003,
+      "axis_local": [
+        -5.3267580501225e-08,
+        0.99999999999999,
+        8.7927954435813e-08
+      ]
+    },
+    "right_hip_motor_joint2": {
+      "lower_deg": -40.0,
+      "upper_deg": 57.29577636718765,
+      "axis_local": [
+        0.99999999999999,
+        1.064303096912e-07,
+        -6.4986401766216e-13
+      ]
+    },
+    "right_leg_joint2": {
+      "lower_deg": -57.29577636718765,
+      "upper_deg": 57.29577636718765,
+      "axis_local": [
+        2.9264537324104e-08,
+        1.3797798707679e-07,
+        0.99999999999999
+      ]
+    },
+    "right_leg_joint18": {
+      "lower_deg": -10.0,
+      "upper_deg": 70.00000000000003,
+      "axis_local": [
+        2.7759893557244e-08,
+        0.99999999999998,
+        1.7529904250329e-07
+      ]
+    }
+  },
+  "total_mass_kg": 9.282282884349115,
+  "waist_mass_kg": 2.0,
+  "motor": {
+    "profile": "GDS68",
+    "spec": {
+      "voltage": 48,
+      "voltage_range_v": [
+        24.0,
+        56.0
+      ],
+      "rated_torque": 7.5,
+      "stall_torque": 22.0,
+      "rated_rpm": 110.0,
+      "max_rpm": 320.0,
+      "phase_to_phase_resistance_ohm": 0.439,
+      "phase_to_phase_inductance_mh": 0.000403,
+      "speed_constant_rpm_per_v": 5.7,
+      "torque_constant_nm_per_a": 1.0
+    },
+    "effort_limit_nm": 7.5,
+    "velocity_limit_rad_s": 33.510321638291124,
+    "stiffness": 60.0,
+    "damping": 0.2
+  },
+  "verification_scope": "geometry/kinematic preview and imported physical-parameter consistency; no training on this model yet",
+  "previous_snapshot": "humanoid_joint24_roll_m40_knee70_20261119",
+  "change": "Both knee lower limits 0 to -10 deg; zero pose, axes and all physical properties unchanged"
+}
